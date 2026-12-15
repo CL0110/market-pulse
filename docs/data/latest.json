@@ -1,51 +1,1236 @@
 {
   "date": "2026-12-15",
-  "generated_et": "2026-12-15 08:14 EST",
-  "count": 696,
+  "generated_et": "2026-12-15 10:54 EST",
+  "count": 806,
   "by_category": {
-    "Markets": 391,
-    "Economy": 170,
-    "Policy": 135
+    "Markets": 474,
+    "Economy": 194,
+    "Policy": 138
   },
   "mood": {
     "overall": {
-      "index": -49,
-      "positive": 56,
-      "negative": 164,
-      "neutral": 205,
-      "relevant": 425,
-      "scored": 696,
-      "total": 696
+      "index": -46,
+      "positive": 69,
+      "negative": 187,
+      "neutral": 219,
+      "relevant": 475,
+      "scored": 806,
+      "total": 806
     },
     "Markets": {
       "index": -49,
-      "positive": 33,
-      "negative": 96,
-      "neutral": 49,
-      "relevant": 178,
-      "scored": 391,
-      "total": 391
+      "positive": 38,
+      "negative": 112,
+      "neutral": 55,
+      "relevant": 205,
+      "scored": 474,
+      "total": 474
     },
     "Economy": {
-      "index": -53,
-      "positive": 21,
-      "negative": 68,
-      "neutral": 60,
-      "relevant": 149,
-      "scored": 170,
-      "total": 170
+      "index": -44,
+      "positive": 29,
+      "negative": 75,
+      "neutral": 66,
+      "relevant": 170,
+      "scored": 194,
+      "total": 194
     },
     "Policy": {
       "index": 100,
       "positive": 2,
       "negative": 0,
-      "neutral": 96,
-      "relevant": 98,
-      "scored": 135,
-      "total": 135
+      "neutral": 98,
+      "relevant": 100,
+      "scored": 138,
+      "total": 138
     }
   },
   "items": [
+    {
+      "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+      "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T10:52:18-05:00",
+      "summary": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+      "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "feed": "MarketWatch Top",
+      "category": "Markets",
+      "published": "2026-12-15T10:47:00-05:00",
+      "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Three reasons interest rates may go up this week – and one reason the Bank of England might hold off",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTRoN1QzZjVXeTktdFEyWHV4S0RyQXBKaUdPQldFalJxeldkMjZoQ2o0elc2blpDLXJBRWx2YVNCQ0stWGVnNU9XZEJQVnFHZWdsaVZjYk1EcVdQY1psZC1TSjZmcm5UaHBscUVhS1dwRVpHcWRNbzYxZ2lNYnJ4aExEOGo3TWEx?oc=5",
+      "source": "Yahoo Finance UK",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T10:46:34-05:00",
+      "summary": "Three reasons interest rates may go up this week – and one reason the Bank of England might hold off Yahoo Finance UK",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+      "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T10:45:20-05:00",
+      "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "2027: The Year Significant Job Losses Emerge Due To AI",
+      "url": "https://seekingalpha.com/article/4977986-2027-year-significant-job-losses-emerge-due-to-ai?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:45:14-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T10:45:12-05:00",
+      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.1,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "JFrog: One Of The More Shock-Resistant AI Plays (Rating Downgrade)",
+      "url": "https://seekingalpha.com/article/4977985-jfrog-one-of-the-more-shock-resistant-ai-plays-rating-downgrade?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:45:06-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "U.S. PPI Falls, But Sticky Core Will Do Little To Placate The Hawks",
+      "url": "https://seekingalpha.com/article/4978001-us-ppi-falls-sticky-core-will-do-little-to-placate-hawks?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:45:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Austal: Why A Sale Beats A Turnaround",
+      "url": "https://seekingalpha.com/article/4977982-austal-why-a-sale-beats-a-turnaround?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:44:13-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "China Gold Market Update: Strong Wholesale Demand In November",
+      "url": "https://seekingalpha.com/article/4977981-china-gold-market-update-strong-wholesale-demand-november?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:43:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Barrick Mining: 3 Reasons I'm Bullish For 2027 Despite Pakistan",
+      "url": "https://seekingalpha.com/article/4977980-barrick-mining-3-reasons-im-bullish-for-2027-despite-pakistan?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:40:31-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Retail therapy? U-M expert says holiday shopping off to solid start, even with persistent inflation",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWW1KYTYtWGRVQnhWOTgxVTc2TkhfV3ZfWWxINUR5VWJ3NEFsMkFpbmVNcDJmWTN4bmhET1JER2dPMVZyNzJ6WTZMMWdWR3E3bTdLMjFJVklxOEVDUG96c2pQOWZmVVJtZlUxc05XUFJBTHFBam9lVkR3bXJDdGpQcXlYb2V5bFgxSkkyNzBHa3hjbVlCck9yZWxMTEdwTnJVZWZHQ0NPOXlKTk9HZVNfOC04T2pTSzhoSjRjZXZn?oc=5",
+      "source": "University of Michigan News",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T10:39:04-05:00",
+      "summary": "Retail therapy? U-M expert says holiday shopping off to solid start, even with persistent inflation University of Michigan News",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "OpenAI's Skydive May Start Another SaaSpocalypse",
+      "url": "https://seekingalpha.com/article/4977979-openais-skydive-may-start-another-saaspocalypse?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:36:52-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "IMAX Corporation: The Odyssey Won't Repeat, But The Platform Keeps Growing (HOLD)",
+      "url": "https://seekingalpha.com/article/4977978-imax-the-odyssey-wont-repeat-but-the-platform-keeps-growing-hold?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:33:46-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Argan: Energy Revolution Is Real - Regulatory/Sentiment Headwinds Persist",
+      "url": "https://seekingalpha.com/article/4977923-argan-energy-revolution-real-regulatory-sentiment-headwinds-persist?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:30:28-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Hawthorn Bancshares: A Strong Post-Acquisition Result, With More To Come",
+      "url": "https://seekingalpha.com/article/4977638-hawthorn-bancshares-strong-post-acquisition-result-with-more-to-come?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:30:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hOVM5V3V5ckk5d0c2eTlIZms1SkVZQ19VVmpzTFExbzBQbGhtOVE5TmRFNEQ2U3h0N1NqSTJjWmRwS3hkRlVSQ29RTElVNmxPRU05QnhZUnFJNnV3SFhxNWt4TQ?oc=5",
+      "source": "U.S. Department of the Treasury (.gov)",
+      "feed": "US Treasury",
+      "category": "Policy",
+      "published": "2026-12-15T10:30:00-05:00",
+      "summary": "Treasury Targets Enablers of Human Trafficking and Scam Compounds U.S. Department of the Treasury (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "feed": "MarketWatch Top",
+      "category": "Markets",
+      "published": "2026-12-15T10:28:00-05:00",
+      "summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Legend Biotech: Breaking Down Its Latest CAR-T Candidate, LB2501",
+      "url": "https://seekingalpha.com/article/4977975-legend-biotech-breaking-down-its-latest-car-t-candidate-lb2501?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:26:22-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Clearwater Paper: 3 Price Increases Support Our Buy Case",
+      "url": "https://seekingalpha.com/article/4977974-clearwater-paper-three-price-increases-support-our-buy-case?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:23:14-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+      "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "feed": "MarketWatch Top",
+      "category": "Markets",
+      "published": "2026-12-15T10:22:00-05:00",
+      "summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Ryerson Holding: A Solid First Year With Olympic Steel",
+      "url": "https://seekingalpha.com/article/4977973-ryerson-holding-a-solid-first-year-with-olympic-steel?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:17:35-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Utilities: 3 Calls As The Investment Boom Fuels A Funding Surge",
+      "url": "https://seekingalpha.com/article/4977972-utilities-3-calls-investment-boom-fuels-funding-surge?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:17:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Adobe: ARR Weakness Real, But Cheap Multiples, Enterprise Expansion Are Opportunities",
+      "url": "https://seekingalpha.com/article/4977915-adobe-stock-arr-weakness-real-cheap-multiples-enterprise-expansion-opportunities?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:15:22-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.1,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "People Incorporated: Looks Like A Deep Value Opportunity But Is Likely A Value Trap",
+      "url": "https://seekingalpha.com/article/4977970-people-incorporated-looks-like-a-deep-value-opportunity-but-is-likely-a-value-trap?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:12:22-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Centrus Energy: Investor Day Highlights The Risks And Opportunities",
+      "url": "https://seekingalpha.com/article/4977968-centrus-energy-investor-day-highlights-the-risks-and-opportunities?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:10:21-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
+      "url": "https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "feed": "MarketWatch Top",
+      "category": "Markets",
+      "published": "2026-12-15T10:10:00-05:00",
+      "summary": "Sales of “Magic: The Gathering” keep growing, helped by nostalgia and rarities. But some game-shop owners worry that the good times may not last.",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Fidelity Freedom 2015 Fund Q3 2026 Commentary",
+      "url": "https://seekingalpha.com/article/4977969-fidelity-freedom-2015-fund-q3-2026-commentary?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:10:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Two Passenger Jets Collide on Taxiway at JFK Airport",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHQ3US04bFljdkhkVlFDNk9QNTM2UjNHenhCMlR4d3hGNlpfb3REREpXd1NrTi1NTk9DbkZsZGhUQnZXUHpXdVZEZFg3Z0FqdFg3NFNWbVl3R043eVl1aVFGdjE4NTFWODVGVkJpX1dad1pwSmM0S0k1Rl9JbmFWWUxTc0JfTzF3?oc=5",
+      "source": "WSJ",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T10:09:00-05:00",
+      "summary": "Two Passenger Jets Collide on Taxiway at JFK Airport WSJ Three people injured after planes clip tails at JFK airport in New York BBC At Least 3 Are Injured in Plane Collision on J.F.K. Taxiway The New York Times El Al, Delta Connection planes collide at JFK Airport, forcing 310 p",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "AGNC Investment: Your Dividend Isn't Safe Anymore",
+      "url": "https://seekingalpha.com/article/4977902-agnc-investment-your-dividend-isnt-safe-anymore?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:08:52-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Austal: The Price Already Pays For A Sale That Isn't Signed - Hold",
+      "url": "https://seekingalpha.com/article/4977967-austal-the-price-already-pays-for-a-sale-that-isnt-signed-hold?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:06:38-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "SETM: Selling May Abate, But The Overall Investment Case Doesn't Look Compelling Enough Now",
+      "url": "https://seekingalpha.com/article/4977966-setm-selling-may-abate-but-the-overall-investment-case-doesnt-look-compelling-enough-now?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:06:24-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Oracle Earnings Give Nasdaq a Lift",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
+      "source": "WSJ",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T10:05:00-05:00",
+      "summary": "Oracle Earnings Give Nasdaq a Lift WSJ",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "ServiceNow, Inc. (NOW) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+      "url": "https://seekingalpha.com/article/4977989-servicenow-inc-now-presents-at-10th-annual-wells-fargo-tmt-summit-transcript?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:04:27-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Buying Opportunity In SiTime",
+      "url": "https://seekingalpha.com/article/4977965-buying-opportunity-in-sitime?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:04:13-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Pfizer’s $5 Billion Patent Headache Is Coming Faster Than Its Obesity Bet",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlMwMHZDZHdfM2NCY25FeEJZNDR4WDhKRVV4Q1RGWDhOMEFkcE5uZGY4TFNlZG0yTlU1dmtOY25vemsyODNYUVJka29XTWZVamV5NFUxMV9uM2JtU09tQ1N3UXVzMjBGYms2N1premk3cmFqMEZTZWdXTXNlRnB4QXhUY1FzTUhCLWF6RVJIT3VCQQ?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-15T10:02:00-05:00",
+      "summary": "Pfizer’s $5 Billion Patent Headache Is Coming Faster Than Its Obesity Bet Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "DTE Energy: Powering Growth, But Not My Portfolio",
+      "url": "https://seekingalpha.com/article/4977964-dte-energy-powering-growth-but-not-my-portfolio?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T10:00:51-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "AstraZeneca: Rhythm Adds Risk, Oncology Drives Growth",
+      "url": "https://seekingalpha.com/article/4977962-astrazeneca-rhythm-adds-risk-oncology-drives-growth?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T09:58:53-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Dave Inc.: Execution Is Compelling, But Growth Is Normalizing",
+      "url": "https://seekingalpha.com/article/4977961-dave-inc-execution-is-compelling-but-growth-is-normalizing?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T09:56:35-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.1,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "DHT Holdings: Dilution Today For Badly Timed Growth In The Future (Rating Downgrade)",
+      "url": "https://seekingalpha.com/article/4977959-dht-holdings-dilution-today-for-badly-timed-growth-in-the-future-downgrade?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T09:54:01-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+      "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "feed": "MarketWatch Top",
+      "category": "Markets",
+      "published": "2026-12-15T09:54:00-05:00",
+      "summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Syntec Optics: Keep It On Your Watchlist As Valuations And Technicals Look Unappealing Now",
+      "url": "https://seekingalpha.com/article/4977958-syntec-optics-keep-it-on-your-watchlist-as-valuations-and-technicals-look-unappealing-now?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T09:53:48-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Riksbank can still look through inflation undershoots",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUE5FdG5yRmNKTWVBOXJNbGpTSHF5MTNYNlBic2tUcXhmSjU2RFVHZ3VQWmFEdzBKQ0NwOVpDdnlFek8weXJoWVVFb3kyaFFsZDVlTUpUZlpjOWJyWko5TXBVeF80MnBXWE5UREtnMWNZcERqV2p0anF4dlA1Y0J1X1JWbHFNSzNNc3RkWG1R?oc=5",
+      "source": "ing think",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T09:51:33-05:00",
+      "summary": "Riksbank can still look through inflation undershoots ing think",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+      "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "feed": "MarketWatch Top",
+      "category": "Markets",
+      "published": "2026-12-15T09:48:00-05:00",
+      "summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence.",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "The economy isn't doing Main Street many favors",
+      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T09:45:59-05:00",
+      "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "NovaGold: Landmark Project But A Lot Of Attached Risk",
+      "url": "https://seekingalpha.com/article/4977957-novagold-landmark-project-but-a-lot-of-attached-risk?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T09:45:05-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "High Core Inflation Driven Solely By Energy And Tariffs",
+      "url": "https://seekingalpha.com/article/4977977-high-core-inflation-driven-solely-by-energy-tariffs?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-15T09:45:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Micron Stock’s New Resilience Defies Memory Warning",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMk1KcGpXZHRDYUlUUERtb3huRERvMy1wMk9xbkpwdnhYZDlDT2xNWFdaM2dDbzY3M0tEVUFxRHBWLS1mazJSODlUcTNHNGlyQXUtdEhUNmR6Mk9JQW4wLWs5Z2pPYWljS2d1M21nbjJOX213Sm1Qc2E4OXN2dw?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-15T09:44:00-05:00",
+      "summary": "Micron Stock’s New Resilience Defies Memory Warning Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T09:43:24-05:00",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+      "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "feed": "MarketWatch Top",
+      "category": "Markets",
+      "published": "2026-12-15T09:38:00-05:00",
+      "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
+      "source": "Axios",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T09:35:52-05:00",
+      "summary": "Exclusive: OpenAI pitches new federal, global AI agencies Axios See more headlines & perspectives on Google News",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T09:34:50-05:00",
+      "summary": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January Yahoo Finance",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T09:34:41-05:00",
+      "summary": "Perimeter Compute announced $41 million in seed funding to expand. The company essentially turns offices, hotels and warehouses into mini data centers.",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.2,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Core PPI data 'continue to disappoint' amid elevated inflation",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3UyWDU3UXM4VnJiYTZ2eVQ4YUdMUzBiYmJvUXNsaS0zNFZzaHcxNncxSl9ycWxtQWhKdVlzVUYzR2VKSlBZU25BMy1fMC1Db29IaXp0bFhpUTNWTmN2Y2NfRkZhdUhRWDRKMmUtckhlWnFzYTFseDRVVFA2RTBiQTVfU0FtYldjQUdOWEtGT0FuSjhOOW9DVUUtVjE3MWVTMzRiWC1uQUUwTzA?oc=5",
+      "source": "InvestmentNews",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T09:34:24-05:00",
+      "summary": "Core PPI data 'continue to disappoint' amid elevated inflation InvestmentNews",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Gold pares gains as inflation fears keep Fed hike bets alive",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T09:29:39-05:00",
+      "summary": "Gold pares gains as inflation fears keep Fed hike bets alive Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "We're buying more of a newer position as the market enters oversold territory",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T09:27:57-05:00",
+      "summary": "Our discipline dictates that when the S&P Oscillator breaches the minus-4% threshold, we look for some buy opportunities.",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Bank of Canada rate moves could be back on ice after latest inflation news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYmFSa0xpbFZrSXVWakNJUkloS3lVWWR3aHZQUHI1N1plSzliZlM1cVdnZmJ6b2ZINFU5aGpPNVZZZnF1WU8teVh0bXpSNVBCUk9FVTdNX1dNU2VTV0dPU3ZaazZyTzJMNnZ3cW1ab25Sa19UVUZ0SEo1ZjczOExpQVNnSUJqSTBNbEFrOUhpUl9qWDA1Y2VlRGNCaGhIalg0b0pOcGM0bnpUZFptbGYxY29Ta1pxbDFHSm44b0F0ejdVdzdkRnVpcF9hMGtwYmpldlpBd0tZZGM?oc=5",
+      "source": "mpamag.com",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T09:22:07-05:00",
+      "summary": "Bank of Canada rate moves could be back on ice after latest inflation news mpamag.com",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Wholesale prices fell slightly in November, but inflation persists",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMXE2Y0pSQUw1bE81NTJfWTV6LWNkSGpITFhwUldfRkhNaWdlYklMMnJZMXE0LUU2VlplLVFkM1ZodnY0Ql9tZ1RtZGgzX252X0xGb01VM2dFWmtqdnhxRXIzSXpuVDBxZ3N0LVI0ZGZaejhVRllrTXRrbmxpcktTUlBsRERodmoxSU5yRFc0VUZ6U2ZuclIyaWg2ekxoZWhWeVlaMTJHdEs3dlI0bGs0ZjYzUjNyQQ?oc=5",
+      "source": "CNN",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T09:20:45-05:00",
+      "summary": "Wholesale prices fell slightly in November, but inflation persists CNN",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.1,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "European shares retreat, US futures attempt rebound ahead of inflation data",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-15T09:15:37-05:00",
+      "summary": "European shares retreat, US futures attempt rebound ahead of inflation data Reuters",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Stock Market Today: Oracle Dampens Stocks’ Inflation Fears Before the Opening Bell",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTAtMV9rdUtGSk9HU3EtbUpHOFJwTmU1Z3FXeEZ6MHRMNFhrQ0hES2I3SE9tb2lCS0hjaTk1dDJLeTVFcnRNdmU4MVpEOW1wY180SjdKUHBHeU1VMWF1bDM4MEhvc3lEcFBOc1RUdU1CVFlITDVScTVTd0RqOG5fNzJhVVhQNmxUMDdqWUUxeE5OSGdwUUNQaVdrOUxkc3UwWWk0cGJwQ1daZzQ2S2wtYTE1X0V2QnU4cVJGbXJmb3NjUQ?oc=5",
+      "source": "24/7 Wall St.",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T09:15:00-05:00",
+      "summary": "Stock Market Today: Oracle Dampens Stocks’ Inflation Fears Before the Opening Bell 24/7 Wall St.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWE4ZUphcU85Y2F2ZjlQOGdqTWlDdVpEaWZ3QTJkNzZ1OUtjUjlFMThGalJ1WGFqMzRpSlQ4OU1ZdTQ2T19fZDFCamhkQ2xFUHVBOV9mbnFUM1hzTlQ5QTZOX016RXB4THJIczVwc0VNU0dXY3d4bWFNTXA4VDhxbHZyX0oySDdiOFRrVGJwbjZHR2UyQS1WMWs2MEVzZkZ3VTJNQVNYckZyeGJDdHFFM2Z2R201UQ?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-15T09:12:39-05:00",
+      "summary": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers Bloomberg",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+      "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T09:11:38-05:00",
+      "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Congo Customs Temporarily Bars Copper Exports by 45 Producers",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbTlFdExHeTVMTjVONWVORWVuUEFFWFRCcnpsX1hNbjY1X1hrX1dOczd0dWRPM2xkQWNpVDg2emZVa0ZtODFMdmg1WlRxQnV1bHBoX0laMURoT2E3SVZ0MUVXYWZULWlxN1ZFNjFUMDllVExPektFOXhaTHV5VTRLdVhuUVp2NU1yT0xLNE5mTFRQUjJ0NTVxMF9CSjRiY3g0cVJlN0wwMEVpTC1KQTdZVWt3?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-15T09:03:55-05:00",
+      "summary": "Congo Customs Temporarily Bars Copper Exports by 45 Producers Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+      "source": "Guardian Business",
+      "feed": "Guardian Business",
+      "category": "Economy",
+      "published": "2026-12-15T08:55:23-05:00",
+      "summary": "Authorities say two planes, carrying a total of 310 passengers, clipped tails amid conditions of heavy fog Three people were injured in a collision between two planes on the ground at New York ’s JFK international airport early on Tuesday, the latest in a series of recent safety-",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Wholesale Inflation Dips 0.1% in November as Falling Fuel Costs Give Businesses a Break",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnRiZWJFZ051c0FyTk16UjNDNFhBaUZVZ1dIR0hhakxGSXAyMFkycWtjWXdxYUtkMWF4OURSaVdqU0VKamFJYlBsa2dlTFdMUmtCVllxTWtqTGFmSjR6cHh5YUV6TWN1X2VnY0Vma1IxYURnR3REZmZ2Y3dUd1VsdWhDaV9rMnJs?oc=5",
+      "source": "Barron's",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:51:00-05:00",
+      "summary": "Wholesale Inflation Dips 0.1% in November as Falling Fuel Costs Give Businesses a Break Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T08:46:00-05:00",
+      "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+      "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T08:43:57-05:00",
+      "summary": "Canada’s inflation slowed to 2.4% in November as gasoline prices fell, strengthening the case for the Bank of Canada to hold rates steady on Jan. 27.",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Key Gauge of US Producer Prices Advances at Firm Pace",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHV5UFlsRGp5czlBN21XYmdPWDJjVTRVNXhpU29lMEZKbldjaFBJNTA3R1poZmJpQlo2dlhYaWpzb2lJdzhTa3JNNmtPeS1MX0c1UEU0Q3hfSm5vWllRSTVHUXJkRTY3aXRSNE9xSWR5STJoNnI0bWE1SG5hWmFWR2VsUm9vVWJYTFJzRk9kTzZuemtMNVhwTU1QbF9lVEtuR2hKR0I4TQ?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-15T08:43:18-05:00",
+      "summary": "Key Gauge of US Producer Prices Advances at Firm Pace Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Inflation to ease, Boston Fed chief says after Maine business check-ins",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjJMSms5N1U2dGFUNGhscVNlbWl0dWU4X2hjcFprWkFrWHZLZWdtRWdidmpNRDR2bk1USUN1dks4YWNBRFliNll6V3Q1WUkybEk4S1VITjNTTHdMbDlIX1Qwaml3SHBIUTdGaG9HQkR2MHRLTVFMQ3BoeDdYODdQT21xbXQwbVNOT0VtTzJEaW8zckpmdVp2M0hiTjdxaVhiZmc?oc=5",
+      "source": "Mainebiz",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:38:14-05:00",
+      "summary": "Inflation to ease, Boston Fed chief says after Maine business check-ins Mainebiz",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "BP shrinks oil output in CEO’s strategy overhaul",
+      "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "feed": "Financial Times",
+      "category": "Markets",
+      "published": "2026-12-15T08:38:04-05:00",
+      "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Inflation, economy top list of American concerns for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZZEVmYkI4MnkyQnE5bkFIYVhtYnpqOE9JV28xY0lZb2RTbTFmeVB2S1dpX2ZrclBnVEFZSHplUmhtQjdJN1BjdGtVRlRnRjhrRkY5MDhjT095bFlmbjNoQVlkX3RfUdIBa0FVX3lxTE1vakRFMU9PVVdvWV9lT29RWE9TMmJYdE1KODZoZXJBVTkyOGdONXRoTlZPMm5TQ0FQZUM1Z3hiUEt1OWczT2ZTbnpGcHFEb0pqakxoc1MwNDJ4cDNJUG1JMUtCVkl3bkVtVWdN?oc=5",
+      "source": "FOX 10 Phoenix",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:34:11-05:00",
+      "summary": "Inflation, economy top list of American concerns for 2027 FOX 10 Phoenix",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Inflation declined to 5.7% in November in producer price index",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0RKeTN2elp4blE4WWV1U1h5aXEzUGVkbG1OLWhCRnQxaG1acFZVSFdCU1BlMWlPYkw5T0lzeVJJcHpOVk9uSE5lckgwYWtlWmlaWnE5cXVOR0RKcnF0WkNrZUNCYWVfY1hIV0JpUGZzbTMzSU5POHRDZy04SU91QzZLUnZzNWVFU3BjSENZWHVJS0Z4VEk4eTBNZHdpZlVDOG1jVFE5bE96ckE4TlFUbGZURnVGeXdjZWduWlhB?oc=5",
+      "source": "Washington Examiner",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:34:01-05:00",
+      "summary": "Inflation declined to 5.7% in November in producer price index Washington Examiner",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Falling Oil Prices Ease Energy-Shock Inflation but Not Hot Demand",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWU5dERHNVF5R3hsekFMb01tSkNwZ1FrSjY4RDA5V1Y3MUJtZVJBd0dScUxsaXEtalBBLUhleTc1d184cmVSMXpUZ2xpRzlGYU5qeV8zRk4tdjlJc2dORGREZWdlVmg2MWpHTzd3U2tPVE9FVjJSMGQtNDFKSmtFRWlGTDhhcElHaHVuNDFGZUNBT0Y2eE5CSmJkLXA0RG5wUE9CakswYw?oc=5",
+      "source": "www.stonex.com",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:31:05-05:00",
+      "summary": "Falling Oil Prices Ease Energy-Shock Inflation but Not Hot Demand www.stonex.com",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.1,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-15T08:30:01-05:00",
+      "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Iran approves 60% pay rise that falls short of soaring inflation",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fb3V6SVFyRzlsVGM5VWZnUzk0TU43Y3ZJUUJza0xWRGZWMmhZX3dDNHdmN2pVbXdsQ0FWUUp3NWFnemxpVnplODlUbFdDbjZhUEE?oc=5",
+      "source": "Iran International",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:27:06-05:00",
+      "summary": "Iran approves 60% pay rise that falls short of soaring inflation Iran International",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Nigerian inflation continues gradual decline before January's election",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0lOSmd6NWhqeHlfUFpCdHV1akVKX3RvRjJTaU1SaUJiSFMwS3pUZjhWT1FPNERwM002cnZTZEtYZm5qODlWX0lmYmVtV0RaMV82OHpLNjVCeExCUEZSS0ZadHpFcGZtLTZYNklkTExiWmpnN2JybXM3NXdzTTVMZ1B5NEV1cU9xNWdoRFVDRlY1UjlxaVk3WWhxRzlVYzN4UjZJU2JfdmJZc1dPSURN?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:24:40-05:00",
+      "summary": "Nigerian inflation continues gradual decline before January's election Reuters",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Trump to meet Xi at G20 in Miami",
+      "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "feed": "Financial Times",
+      "category": "Markets",
+      "published": "2026-12-15T08:19:15-05:00",
+      "summary": "Dinner will be the fourth meeting between the two presidents this year",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Brazil Sees Rates Staying High Despite Sharper Slowdown",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFd0Q283RzlpV0F3U2VVdWZpdWRXTm1uWjduc1VoYTFiazVlTEZQMXNBamZrYzlUNWhrMGE2dkhBTXBjNHBrTjRSUWU4bU5IWTVoMjNhaURJdDBLbC1YdTdTME9DLU9aXzhvWXk5Q05Ja180ckVzZWxXUDJkN1BicmJFdzlKU1IyVGpXY0FUUUNqcXRMN0lHbzJSVXdhZnd4V3VmcTQxUDk1V0FBTVdIVFdpeWdZQQ?oc=5",
+      "source": "Bloomberg",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:11:23-05:00",
+      "summary": "Brazil Sees Rates Staying High Despite Sharper Slowdown Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Investors Stick to ‘America First’ Trade as Global Stocks Rally",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWs3QkhYbzFIaXlLRTZRNkFOck5xdDd1aEwzQlB2cjA0VjBKRzlmMElzQ3laWWZuQjc4RjFDZjE1T25DZktoNUNDWGhFWjlUaS1NemhwcWNqb2tfTGd2ZHJMejA4ei1JNjg5S3hzNWpYSm5NaHlfZ2NHWTI1V3UtMWRzdmRoZ3lGYkZVX2dwN0hJY2Vwa2R2ZGxNbFh5b2g4LTBwY1JOeUhodXUzbkRvVWR3?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-15T08:09:49-05:00",
+      "summary": "Investors Stick to ‘America First’ Trade as Global Stocks Rally Bloomberg",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
     {
       "title": "U-Haul: It's Cheaper Now, But Still Not Enough",
       "url": "https://seekingalpha.com/article/4977917-u-haul-its-cheaper-now-but-still-not-enough?source=feed_all_articles",
@@ -58,6 +1243,36 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T08:08:52-05:00",
+      "summary": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch Yahoo Finance",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Volkswagen, workers clash in latest round of cost-cutting talks as strikes draw closer",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOUJCU0RycU9DTkY5Q1hhdUpKbURGTXpUTk11cVJUNHdOX2tic3V1eklxS2RoSFJ5TzZlVnM0OENnOGs1SVlBTmdjb1E3UHVCNTR5LVA5UWFISTdPaEFtaWVwdGxQMUlkZUppX2ZhM1VoU0FPbll0dWFfaV9OOXNscGt5V2lHWFdoN3FhUGItSjJaTkZOMlk4aHFhOXZfTUF4NHl4em1JRWJ4Nm9XdmZtOEJPSlhqZUVfMjRKcXc4WQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-15T08:06:09-05:00",
+      "summary": "Volkswagen, workers clash in latest round of cost-cutting talks as strikes draw closer Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
         "v": 2
       }
     },
@@ -99,6 +1314,21 @@
       "category": "Markets",
       "published": "2026-12-15T08:04:47-05:00",
       "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "We Saw The New Nissan Skyline. It's Even Better In Person",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2EwSWNDeE5XWFVtamZjSExzdWJ5LVRWRXJENmlQbm83YndXRDZITmdNSUlTcVNDWTczT2ZTUmRBQ1RtdmQ1dzVqZVdISWhBOGxRMExpRkxPR1dTMG9BUEE5d090dmtMb3dJZWstNVNXa0VlZmJOLW9vODdqWDVOa05tWDI?oc=5",
+      "source": "Motor1.com",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T08:03:26-05:00",
+      "summary": "We Saw The New Nissan Skyline. It's Even Better In Person Motor1.com See Exterior Photos of the New 2027 Nissan Skyline Car and Driver Twin-turbo V6, six-speed manual, rear-drive: welcome to the new Nissan Skyline Top Gear America isn't getting the new Nissan Skyline. But this co",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
@@ -267,6 +1497,21 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjZ1Y2l3T3Z3Vzdpdk10cE1HLXgwdDh5RUEwd3p0UTZ6UXBDejJqYmU5enlpSFhiMjk4d0d5R0FmaVFQd1NIbWhycWE0cVVFQzFhTnktM1R3bnZtbFhkMHZPdjhkdWZLUFpBMm9lT3cxbHZPMmxGTVFwYjJYR2lJaUlqWDZiSUlXV24zOW5sVDFERGpFTFJaNWFneE1ESVpNb2FscVBfSFM2N3c?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-15T07:43:59-05:00",
+      "summary": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism Bloomberg",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
         "relevant": true,
         "v": 2
       }
@@ -467,6 +1712,21 @@
       }
     },
     {
+      "title": "Money Market Interest Rates Today: December 15, 2026 – Rates At 5.00%",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLU84dTBsRnhwREhOZkJxQVBQQmNyaWktazNmVDFad2Z6Njc1QmlYakx3MmlvcThRM2FQTGVXNnNUX1pfTm96bnk3MElGanhULXhRLW1rSTViU0d6OXdDS201bFFEdzFnN1AxbGEyWEk5anU4VmZXTU95S0hweEdLQUtZSVFaSHRHbnprUDBjTzNZSGU3d1B4ck9B?oc=5",
+      "source": "Forbes",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T07:25:28-05:00",
+      "summary": "Money Market Interest Rates Today: December 15, 2026 – Rates At 5.00% Forbes",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "GitLab: Growth Momentum Accelerating With Consumption Revenue Taking Off",
       "url": "https://seekingalpha.com/article/4977904-gitlab-growth-momentum-accelerating-with-consumption-revenue-taking-off-upgrade?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -628,6 +1888,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wMWdOQllCa0xRd25tVGJpUDgxTXdfcjhOQWhGMzNyME05MWdIcXE2bUVIX1JZUHJmT041TzBJU2t5T3dYclU0RmtPYXpTQlRTc2VxY1NUbXl1aDhRQjBzd0JaSVAzNWRDNXZVamJaMzYzMjFxamln?oc=5",
+      "source": "Federal Reserve (.gov)",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T07:00:55-05:00",
+      "summary": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation Federal Reserve (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
         "v": 2
       }
     },
@@ -797,6 +2072,21 @@
       }
     },
     {
+      "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-15T06:33:32-05:00",
+      "summary": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "RWS Holdings plc 2026 Q4 - Results - Earnings Call Presentation",
       "url": "https://seekingalpha.com/article/4977905-rws-holdings-plc-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -857,6 +2147,21 @@
       }
     },
     {
+      "title": "State Street explores deals for UBS US businesses amid Swiss capital curbs, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeENkVF9RMlFyajY3alRGRnk5S3kwRTJjVW5IOGhkc3ZOUHQ2UVJJc1ZCMmk3Z0pMdkJKczZnYXI4UlJ4NkJWY1ZiUC1sRWI4cEFpczN5YXdhQWh2bF9FalNUbDZCWENObDhhTk55TkwwalJtckhTeU5VU3JiM1drLXdsZDRfYmZ2WWVUTWE5WHlHYWg3Y2tYdlhhejhVdnZkd3E2REI1djhFUQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-15T06:24:24-05:00",
+      "summary": "State Street explores deals for UBS US businesses amid Swiss capital curbs, FT reports Reuters",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "WaterBridge Infrastructure: Strong EBITDA Growth, Weak Free Cash Flow",
       "url": "https://seekingalpha.com/article/4977890-waterbridge-infrastructure-strong-ebitda-growth-weak-free-cash-flow-hold-for-now?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -894,6 +2199,21 @@
       "category": "Markets",
       "published": "2026-12-15T06:17:00-05:00",
       "summary": "Tesla’s stock saw a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the continent.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXpGV183dmNYZlVvUlhCREIyWW1TWHlhNENTY0VwYWdTS3RGTFlhRHJmYjJUVnhKcVVFQ01MSDVNdnpGVjFoRzMwRVB0Qlp6MjJnbG5qZ0txWGJkVlphbk1fcU1iaUh6YVlkbEU3SzZMQjVoU052VEV1X2JjaGxSSEl6TldTM2tDUDUxTWlqZ3BZZw?oc=5",
+      "source": "The New York Times",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T06:00:29-05:00",
+      "summary": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump The New York Times Tech's top CEOs lived it up with Trump at Mar-a-Lago, but Jensen Huang was conspicuously absent Business Insider Jensen Huang was unable to attend Trump's G20 dinner ",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
@@ -1003,6 +2323,21 @@
         "label": "negative",
         "score": -0.6,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDdNY3BHeFhxekNhek5UbkpCNFdJblB1cHRSelhCaU90TExkcGlmeVZWQWRPM2x2cnRWU2NORUVqbnNYNm9FUDl6ek5EdGVrWnVmdDRPNk1qOHYxWWNDR3NMWnljTlEyZ1BaNTRIemwtZHJkdWd2cVhuM2plaWNUejdoZ0tfdW9OSkh5b3EwMFMwRlAy?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T05:49:31-05:00",
+      "summary": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says Yahoo Finance Nvidia gives Amazon ‘buy now, pay later’ deal on chips Financial Times Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows CoinDesk Nvidia offers Amazon up to a year to pay fo",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1187,6 +2522,21 @@
       }
     },
     {
+      "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHVQZVhrdjRmQjlDRkhLSV9Cb3ZXX0Q5WWJwY01vUjJFTlp4M2lGVTJsc3ZfOV9uTmx3R0hKWmdZNDdpZUVOQmNheUZiSWFOZkFkTDJDdUVjcnI4TEdobmo1REdQYjBVNlNmWWJyTjVVblpxdExxTWFFb2tVckR1alJtM0kwdw?oc=5",
+      "source": "The New York Times",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T05:02:35-05:00",
+      "summary": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question. The New York Times Hirschorn Examines Silicon Valley's Growing Media Influence Peradaban.id Media Matters The New York Times Media Is Tech And Tech Is Media. Whether That’s Good For You Is An Open Q",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5",
       "source": "Yahoo Finance",
@@ -1262,6 +2612,21 @@
       }
     },
     {
+      "title": "Campbell’s quietly discontinues fan favorite: ‘Super disappointing’",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWlxS0hQUXlJb2I5emxhaVo5cHFvcHZCUVF0QVhzZmhvTTE0bEJLV0pQX3d2VzdCYmljelpMS1VySnM4NndSN1hxa1FRemFmcTE4d0VpVS1uRWNHaERJd2ktSDRSLUY3SGpqVzdDaHc5d2JCMG5oTFdWSC1XUHp4ZjBJMHU2alpyMWduY0NBTDVnNzhBMTNEYXFmc1dwY2VZakHSAbYBQVVfeXFMTjZxVC1YMzhUd25VVDM5bDN6MEdNbDdxZHVXd1VmOFYxNnhTWUxOb3U3UGRGa18wdFNtSFJkeGQ1VF9IT2FjdFFaWFVzTlZCYUVaSi1DU29TT2pyNWlTREFSaUJwRGRtd0VXc25DWGdtSVhnR05LVnR3ZTRRZ2JFeGhvQlpKZWFpNHJCZVZtNThpdjhXOVc0ajVPZHQxb1FMQmFseFNlVElnc3dfMUFEVGgtc2tyYXc?oc=5",
+      "source": "AL.com",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T05:00:00-05:00",
+      "summary": "Campbell’s quietly discontinues fan favorite: ‘Super disappointing’ AL.com Retired by Campbell’s, This Casserole Staple Is Now a Missing Ingredient The New York Times Campbell's discontinues holiday staple Cream of Onion soup, suggests alternative swaps ABC News - Breaking News, ",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.2,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Broadcom: Up 2.5% YoY While AI Revenue Surges 245%, A Clear Path Beyond $2 Trillion",
       "url": "https://seekingalpha.com/article/4977870-broadcom-up-2-5-percent-yoy-while-ai-revenue-surges-245-percent-a-clear-path-beyond-2-trillion?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -1332,6 +2697,21 @@
       "sentiment": {
         "label": "positive",
         "score": 0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australian grocery stores",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWNpMlAya0h2Tl9xbTgzQ2xHQWNFbkxwN0xLeHQzMlU0OUs2Sm55Z2w2WDhBcEFtVHAzckFiZWdfeWhYMGRUMUZubm50Q3ZEVDJTOFRoWER0UVd5RnZnOHhOQWZoejJMa2VrYS13LV9Rc1B6WDd0Mkh6dHNGcFgxRzhjTmtZOTRwV3c2OTFoLW95SGQ1ZGRiZEplZ3lFRVJOX0wxV2JVTndNR0ZoaEh6QjNRT211eXlFWm1hZUpR?oc=5",
+      "source": "NBC News",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T04:44:25-05:00",
+      "summary": "Cyberattack leaves shelves empty and halts online shopping at Australian grocery stores NBC News Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores NPR Cyberattacks ‘Every Six Minutes’ Are Just the Beginning Bloomberg ‘Will buildin",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
         "relevant": true,
         "v": 2
       }
@@ -1472,6 +2852,21 @@
       }
     },
     {
+      "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0JnamtWZXdnZkNTTG8zcUVJdFZyQmY1NV91UUtjekRTOWNsV2FrUExJaGhpNlk0RjNIakhOLWlpNVA2X084N1o5X1ptN0VnM29wdnF5X0pZS3JYSXNNYlhLajVSSVdqRmw1NFdRcFhodkFIVkhoR1BURlhyVXlCbnJUZ2FaOHVXVlN0cm1rcFZGZmJpbDRfQW9UNUlZQ1RWaFA2TThHQk5UaW9SejFHZmZ2YUhzNHppa0E?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-15T04:27:46-05:00",
+      "summary": "Global investors stay bullish in December despite AI fears, BofA survey shows Reuters",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Wall Street futures advance ahead of key PPI inflation reading",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbG1PSnBicnVpQ3dvUVJEQTVtcTVlV05uRVJuc0paOTJYLTN1cHZaMzNOQ1FoNmZIc1I2WkNnR1BOVTgxSlpMcTEzRGM1MjRqVkZFZXR3WmtaVWVPcGtIMUhlTE9mZ1VtR2p5MnhHeVJ3cFlxYmZrMl9QbENTUzlWOVUzbndnX3BhaFE1a3NhLUU5Szk0OHFFMjNlLWRlOHFEczdRVGllWFY1SHBYT0dUUE1EbDBrZVdQQ3UyNE9PeHNSTzQ?oc=5",
       "source": "TradingView",
@@ -1498,6 +2893,21 @@
         "label": "positive",
         "score": 0.5,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNW05M2ptTDhta1Z5Y0lHUmh1ODZqSExLWUpuVG0zbHhCS2d0MzJGY0laSUR6b08wbndRb2FlMHJ0MDFCQlNUZWtWLUVrTE5vUTZqbHhhVjR3d1BHbTZLOUxNQUU5TmVGRmszTFdKSlVyNVlNNjNyMVd4Z3hWVDJwZVln?oc=5",
+      "source": "The Hacker News",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T04:27:00-05:00",
+      "summary": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers The Hacker News EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows Reuters NASA, Energy Department hit by AI-powered cyberattacks NewsNation One of the most ",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1678,6 +3088,21 @@
         "label": "negative",
         "score": -0.4,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Australian central bank sells almost half its gold reserves",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5",
+      "source": "Financial Times",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-15T03:37:02-05:00",
+      "summary": "Australian central bank sells almost half its gold reserves Financial Times Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves WSJ RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings Bloomberg In rare move, Australia's central bank pares gold reserves as ot",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
         "v": 2
       }
     },
@@ -1917,6 +3342,21 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "10-year Treasury yield ticks higher after November core producer prices was higher than expected",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5",
+      "source": "CNBC",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-15T02:26:04-05:00",
+      "summary": "10-year Treasury yield ticks higher after November core producer prices was higher than expected CNBC",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
         "relevant": true,
         "v": 2
       }
@@ -2642,6 +4082,21 @@
       }
     },
     {
+      "title": "Bank of Japan set to hike rates to 31-year high, signal more to come",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1h1Z3Rob2daYzZTLXpMcEpQanhUQjJSVE53cFdvYk5XNmE2QkQ5ZzQyUmU4Q1RwekFObU41SldvLUkzY0ZqZzFpXzhXeDFQRVFLWElnamU4V2lIdmtJR0FvcGtqdWZET3lyb1hJODU0N0NFS2wyQzd4R0YwM3dLZUFsUkVQYW5hX2oxeHNXWWJZbWFMRnpxalI0V2xEUzZLeFFLdHVFWQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-14T21:31:41-05:00",
+      "summary": "Bank of Japan set to hike rates to 31-year high, signal more to come Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Iowa revenue forecast rises, but inflation still worries officials",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVllrZ2tHcEpfYjVERlpKb0VUaEVadDFienNpMWM5SzJCWnhOUXJjNVh3M1A1VGJkcWt0bno3UmJGSmM0ZjhUYXJScl9wbWpIeThhbjI4TEZlWVNqTVBET21sdWJ0WVk3bEdpMWxQdXRNMlVLSk9xWHRCdEhSeGtGbE84MEt3Y0VBNjBLbw?oc=5",
       "source": "KCCI",
@@ -2807,6 +4262,21 @@
       }
     },
     {
+      "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+      "source": "Guardian Business",
+      "feed": "Guardian Business",
+      "category": "Economy",
+      "published": "2026-12-14T19:34:43-05:00",
+      "summary": "Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or more Warren Buffett ’s will spells out that his wife will receive $100m and his three kids will each get $20m, but the billionaire also set aside money for all t",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Georgia agriculture department says it will not enforce federal hemp ban - The Atlanta Journal-Constitution",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0dNUEFxb0FTYktQdjJoUzRIQzlHS3N2Ri1kOUY5d1dxc1ZCSDRUdkQ2aG9UcVdraENOZHpmOTZXM3VySTNqLXdGZXphNDcwalhIbWpDbHBTUnBiMWdYV2FuVjNUeWNPWUozLXFDeXFzWEsyY2tKYlB4aW45eTFtUkdNVXFaUU4zYmdfc2RIU2JMMWlmYXlkVw?oc=5",
       "source": "The Atlanta Journal-Constitution",
@@ -2922,6 +4392,21 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Micron Q1 Earnings Preview: Morgan Stanley, Wedbush Keep Buy Ratings but Cut MU Stock Price Targets",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaUZkMDA2eUx3clNtRTduSEppN05waXNuQ3k1U0JaQ1NFbmstbHE5ZThNSDhrZTBmaXZYRXRjbkYwWTJCWDF5N1UwZDNrQUJQNUgxM3V0SmZQRjNvNEZ6NkViTTFCU1I3WFdDV2M1TXlrMlNMNGNyOVZEUjFnSUUtZGc2SUlnYmNVLVNFWWo0c1JuUGFOV3phZGV2a2JCNmNvUThETURsSzE1a1VJb0R1c1Y0WHdlckhyc2RMZUY2ODJGaW55U1E?oc=5",
+      "source": "TipRanks",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-14T18:46:46-05:00",
+      "summary": "Micron Q1 Earnings Preview: Morgan Stanley, Wedbush Keep Buy Ratings but Cut MU Stock Price Targets TipRanks Micron Stock’s New Resilience Defies Memory Warning Barron's Is Micron (MU) a 'Buy' Ahead of Earnings? Zacks Investment Research Is Micron Stock a Buy at $740? Here's What",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
         "relevant": false,
         "v": 2
       }
@@ -3102,6 +4587,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Stanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlNyVUhaXzh2TkUxbC1yeXFEekdTNWRjSFFnd1p3WWk3SktWbWNYNkpmS2RIUTJzSWlzel8xNnVSem9rN3FSUlpldnR6YVFYc0FoMWRyWUoyS0d6NXJic2tnZWlaM2R2OWZYcjZBVVJYZlZYb0V1SlBsa0RSanFxczNWV19iWFpfUVRPbV9uazdabWMyWGhRb1UzdTVXVkRkQXBUNVhwb2FYV0xwaHd5dS12Y3JxOFpScDlNUHhIdVFOYTFISHI0Z1c0RWVIMWJs?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-14T17:59:59-05:00",
+      "summary": "Stanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
         "relevant": false,
         "v": 2
       }
@@ -3572,6 +5072,21 @@
       }
     },
     {
+      "title": "Oil steady, near 4-month lows on forecasts of oil surplus",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-14T15:29:23-05:00",
+      "summary": "Oil steady, near 4-month lows on forecasts of oil surplus Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Stellantis to Pause Production at Nine North American Plants",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXo1TzRVZGJrR1VOTU11VDJHc3EwcVdTTmgyMGl4ZnJpY0NpSTFIWU0xVnR6RDlkaWk2dWl2RE9iNG43bmdHakNQUC1tVTQ1aDBROW9MMU5oQUdqZFFIeUJjbXNaS19UMkF1TXFpa01vTnRFRGNnaDQzWjZHem9rSkM4OV9kZmE4WEpPeDVZdWRWRTVmbkRF?oc=5",
       "source": "Edmunds",
@@ -3582,6 +5097,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.7,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "2027 Stock Market Outlook: Why Nontech and Consumer Stocks Could Outperform Big Tech AI Leaders",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbjY1MS00a01fREdzN0xoWkJ0UElXMHF0WkZORllyYndaeE9QQ3VCeldETndGU0hnbkhkaElIV0VyTE1xaE80a240OWx2cnV2dzNvMUl3VEVpODd4OGZfZmhzYnZ1OEcza0llaWJ4YzFaMnIzVVJkdy1n?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-14T15:17:00-05:00",
+      "summary": "2027 Stock Market Outlook: Why Nontech and Consumer Stocks Could Outperform Big Tech AI Leaders Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
         "relevant": false,
         "v": 2
       }
@@ -3624,6 +5154,21 @@
       "category": "Markets",
       "published": "2026-12-14T15:12:47-05:00",
       "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Exclusive | Berkshire Hathaway’s Business Wire Is Replacing Its CEO",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMDRmZy05M3U3SEdGUTgyNTlYS0NKSUNhR0VndXJVdzF6S0NtMmp4dVcwTHZkaFFMMjJyV0p2VXFPVS1qaUY2Z1QzS18tYWdUTjMtVVdXNGg1VFNLZjZKdDhrLXZGYVV4Y2RsRUFFYU56YWxxbzJyQUZpNWdYcUlxaUZZWVJndXNaNGtHMQ?oc=5",
+      "source": "WSJ",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-14T15:04:00-05:00",
+      "summary": "Exclusive | Berkshire Hathaway’s Business Wire Is Replacing Its CEO WSJ",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
@@ -3972,6 +5517,36 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Boeing layoffs affect more than 800 employees across multiple WA locations",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96RVU5WFFIbG9HcEtlV1FEQUF6cU1ienk2YlFKb3VSYnE3a2Z0Vk9FUXRKUFNlWDFnVU8yZWtmSUhjOVpHZXRFeXE1OGdCME1jV25kU0s5cDdoeVVMUGZSRDhKTjg?oc=5",
+      "source": "MyNorthwest.com",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-14T13:19:32-05:00",
+      "summary": "Boeing layoffs affect more than 800 employees across multiple WA locations MyNorthwest.com Boeing to cut more than 800 workers in Washington state CNBC Scale of Boeing layoffs in WA revealed The Seattle Times Boeing provides details on layoffs; 800+ Washington workers losing jobs",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Google launches Gemini AI assistant to handle emails and errands",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-14T13:13:09-05:00",
+      "summary": "Google launches Gemini AI assistant to handle emails and errands Reuters Google overhauls its Gemini AI agent to better compete with Muse and Dots CNBC The free Gemini Agent begins rolling out in Gemini app today Ars Technica Alphabet may have the upper hand in AI agents despite ",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
         "relevant": false,
         "v": 2
       }
@@ -4397,6 +5972,21 @@
       }
     },
     {
+      "title": "Meta and Microsoft Outages Put Cybersecurity Back in the Spotlight",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGduVmlEcmpheEZ5YjBuaEhZZzJmdGtvUm8xWHBsSV9KdEZCQ2J4Y0p6RW00VGRuRC1DSGJTOW1ReVMzcHhLOG9mbEZnZWh0N3RGLUdiamE0aUp0ZnNGS0hNbG4xOWM3OFNzVkFrNDJlZTM3NmNyaEttT19VQkNVMGV3VkVuM2FOSXZWVFVn?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-14T10:53:00-05:00",
+      "summary": "Meta and Microsoft Outages Put Cybersecurity Back in the Spotlight Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Chipotle's new AI-powered tool predicts how much food to cook at restaurants",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbHdHUVVKUnZoSDZhRlB3eHIxSkk4ZXFUVlNlQnJkdExEQkhqQnlNclVrM2RuaWdOYzlIaHA0WVVoT3VrTkhkU0dwTHdJQ1k1dDNQUm1Ick8xbjE2bjczZnBlTzJQOTFCSzhSNnNLR0VoSFlCWmFjR2NNN2J5N3VKNkNxNDdVcHRHa0x5M2tsWlFYelMxcU9ndkp6VVE3QmtyNkNnVHA1X1plTHNnZUtJSTFBREU?oc=5",
       "source": "Reuters",
@@ -4712,6 +6302,21 @@
       }
     },
     {
+      "title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ01JSEEwYUQzc1ZPQ2V1RDFQQ0FrZElfUjVhS0lHUkxkS1MwRkRHQWFMc3VYR05WelNrcDh4Vnpxb3pId3cxYUJUVzFFSFpHZFpGLXZvMFhNdkI3TFlhWnFPVzBsbWhQeWpQdDNQTEExQjFRaVQ0U09pc3V3VElhNVhMb0ZxMXRCcXRuUW9OUUFKZGlLTGJpMngxa1dDTFVCLU12ekpRZ0J5WUV1WkJZVmpB?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-14T08:20:41-05:00",
+      "summary": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Britain's Monzo Bank valued at $9.4 billion in latest fundraising",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUNodDV5T2cwNkhCbDg4WEtueXBzUWxFZlJlRWVpeWc1OFpWS1ZaR1ljYmlPZG5FWlE3MnlRODdIQTR4bzktcFVWZmluQl9EaGtON2hyc252REpjSVJXWXkxenZZR2JTbjlVWkoyRE5lVXlYUWpiTWtqMDhvV2pyUmRXVWlVVXJFMlZZVEMxSTIyT2RRYnpLcWl6Xzd2dkZ2NEJpb1JQU0dEQQ?oc=5",
       "source": "Reuters",
@@ -4752,6 +6357,21 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Has AI just created its own next major investment opportunity?",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVk4QkNIeURrcndfeERha1JyaEVVZGtKTEhreUxsbXBTcld5RUxYVmJmYUI3bUsyUnJHR1d3NkhOVDZRSWtoSy1jdEJtMVVQdTBjX0JKWXdPZGk5Z0p1TENSbmZYYzZMbzR5RHNTNFNJMmJ3N01BdmZGQnhSUlJTRWVOWFloX1VDNkZyblJIZ3JyZw?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-14T08:05:02-05:00",
+      "summary": "Has AI just created its own next major investment opportunity? Yahoo Finance The AI Financing Frenzy Is Upending a 20-Year Stock-Market Squeeze Bloomberg The AI Drag on the Stock Market Is Even Worse Than It Looks WSJ I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale (NAS",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
         "relevant": false,
         "v": 2
       }
@@ -9962,6 +11582,21 @@
       }
     },
     {
+      "title": "Data Retrieval Tools are Currently Not Available",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kSUlVblR6a3F5blZheFk0ZG8xRUJhazgtQUE0ZDhaZ0pKU2dsc0plejQ0NE9DdFNOM1NYTTlWTlcwd0I1NjVXQU10SQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2018-10-05T17:37:28-04:00",
+      "summary": "Data Retrieval Tools are Currently Not Available Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Canton-Massillon, OH Economy at a Glance",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TZUpBclluTF9fQ3U4Y0hKd1lNREM1a1NTdTNkLTQzNjVHSWY4NFVTYlZUUGRRWml5aUVBVF9YV09KamI3aUc1MDExeGxHZHFwWF9yV3NMdS0?oc=5",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -10029,6 +11664,21 @@
       "category": "Policy",
       "published": "2016-12-16T01:26:40-05:00",
       "summary": "Lake Charles, LA Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Flagstaff, AZ Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Na2RaeGQ3WXlRd2l2aV81ejVHNzlVc2l3amNRelotV3UxM3gtNGN4VUNVUGhBZ1VpVTROTmREVjFIZTcyOG1wSVAtZWxwd2puUWdqTDVMMlZVVkFW?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-16T01:12:48-05:00",
+      "summary": "Flagstaff, AZ Economy at a Glance Bureau of Labor Statistics (.gov)",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
