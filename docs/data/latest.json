@@ -1,51 +1,516 @@
 {
   "date": "2026-12-20",
-  "generated_et": "2026-12-20 12:34 EST",
-  "count": 602,
+  "generated_et": "2026-12-20 15:31 EST",
+  "count": 683,
   "by_category": {
-    "Markets": 310,
-    "Economy": 161,
-    "Policy": 131
+    "Markets": 374,
+    "Economy": 172,
+    "Policy": 137
   },
   "mood": {
     "overall": {
-      "index": -53,
+      "index": -57,
       "positive": 44,
-      "negative": 145,
-      "neutral": 162,
-      "relevant": 351,
-      "scored": 602,
-      "total": 602
+      "negative": 159,
+      "neutral": 173,
+      "relevant": 376,
+      "scored": 683,
+      "total": 683
     },
     "Markets": {
-      "index": -42,
+      "index": -48,
       "positive": 32,
-      "negative": 79,
-      "neutral": 34,
-      "relevant": 145,
-      "scored": 310,
-      "total": 310
+      "negative": 90,
+      "neutral": 36,
+      "relevant": 158,
+      "scored": 374,
+      "total": 374
     },
     "Economy": {
-      "index": -67,
+      "index": -68,
       "positive": 12,
-      "negative": 61,
-      "neutral": 49,
-      "relevant": 122,
-      "scored": 161,
-      "total": 161
+      "negative": 64,
+      "neutral": 54,
+      "relevant": 130,
+      "scored": 172,
+      "total": 172
     },
     "Policy": {
       "index": -100,
       "positive": 0,
       "negative": 5,
-      "neutral": 79,
-      "relevant": 84,
-      "scored": 131,
-      "total": 131
+      "neutral": 83,
+      "relevant": 88,
+      "scored": 137,
+      "total": 137
     }
   },
   "items": [
+    {
+      "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-20T15:24:42-05:00",
+      "summary": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-20T15:06:14-05:00",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
+      "source": "Bloomberg",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T15:00:00-05:00",
+      "summary": "Bond Traders Look Beyond Holidays And Expect Testing January Bloomberg",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Ticker: Inflation, consumer sentiment on tap",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMGUwY25UR2twZkRMSFdPQnFtWGlqcjdyX09rVERoRTZ5U2pFNnZyaUJEck9Nd1FKMGc1UGJBYUVtb192MVBJZUY5ZFp1WE5wZ1pNWkNPWFRRZnZoZXpHVE83dV9nT2h4MFVrT3l2dkVZS0xWLVZPLW9oa3dmUVRFc013eHY0TlB2cGFB?oc=5",
+      "source": "Boston Herald",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T14:46:12-05:00",
+      "summary": "Ticker: Inflation, consumer sentiment on tap Boston Herald",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "feed": "Financial Times",
+      "category": "Markets",
+      "published": "2026-12-20T14:36:20-05:00",
+      "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-20T14:30:58-05:00",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Western Asset Inflation-Linked Opportunities & Income Fund Q3 2026 Commentary",
+      "url": "https://seekingalpha.com/article/4979303-western-asset-inflation-linked-opportunities-and-income-fund-q3-2026-commentary?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T14:29:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "EPOL: Concentration In Financials Looks Like A Strength",
+      "url": "https://seekingalpha.com/article/4979302-epol-concentration-in-financials-looks-like-a-strength?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T14:22:38-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Northern Large Cap Core Fund Q3 2026 Commentary",
+      "url": "https://seekingalpha.com/article/4979301-northern-large-cap-core-fund-q3-2026-commentary?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T14:22:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Columbia Select Mid Cap Value Fund Q3 2026 Commentary",
+      "url": "https://seekingalpha.com/article/4979300-columbia-select-mid-cap-value-fund-q3-2026-commentary?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T14:17:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Oracle: Buy Fully Funded Disbelief",
+      "url": "https://seekingalpha.com/article/4979284-oracle-buy-fully-funded-disbelief?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T14:00:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Exclusive | The half-mile of hell plaguing SoCal’s $1.3B ultra-luxe new airport: ‘Shocked to see it’",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVU5RX0VVX1l0UVhQNkxodkNTV0ozNEF1UHNTXy05VFk0cVVCQjltZmNsY2FVd1ZFdnprOWpPajgyMXdrSWpaNmd3THJsc1dpZFZYbF9lVzdtQXZuZ3JRVnlmOS1LQjFJaHhvSlZSUFRIckhtUlM4S2VaSnNadFRVTXYzckNwZjhXaXlqZnh0bThVY2ZsLTlnSXAyVnlvcmdjNFFSRW1yVVVpQm4xc2JPSG0yYklTODcyLWc?oc=5",
+      "source": "New York Post",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T14:00:00-05:00",
+      "summary": "Exclusive | The half-mile of hell plaguing SoCal’s $1.3B ultra-luxe new airport: ‘Shocked to see it’ New York Post See more headlines & perspectives on Google News",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Harbor SMID Cap Value ETF Q3 2026 Portfolio Performance",
+      "url": "https://seekingalpha.com/article/4979299-harbor-smid-cap-value-etf-q3-2026-portfolio-performance?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T13:52:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Harbor SMID Cap Value ETF Q3 2026 Commentary",
+      "url": "https://seekingalpha.com/article/4979298-harbor-smid-cap-value-etf-q3-2026-commentary?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T13:43:00-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Own one of these iPhones? Claim your share of Apple's $250M",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3RTZzJ6TXlJbWEzX3hta1prYkQ3MWtacFk3dnhrWUlkc1pLdzhDWUFUM3dMLS1LQ2ZiN3RWNmlibXBqUmR3RlVacVpiOVg1ZzY1cG9RTThvSVZQTGxXd25DcTEyTjdTTThTTnAwOWN3UUdIemlrTzhzU2Fhck9abXRhWFpnd3pxeTVXaU9JWFhTdTNWZ0UzRl9xbmpxOEFFYzlOQ0QyNkh0dlpaU1c4VXlrMXRsaEZsREtj?oc=5",
+      "source": "USA Today",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T13:40:00-05:00",
+      "summary": "Own one of these iPhones? Claim your share of Apple's $250M USA Today See more headlines & perspectives on Google News",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-20T13:34:09-05:00",
+      "summary": "Nvidia to help develop research centre with Israel's Sheba medical center Reuters",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5",
+      "source": "Barron's",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T13:31:08-05:00",
+      "summary": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Wall Street's Biggest 2027 Fears: Cyberattacks, Sticky Inflation and Geopolitical Risks",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWTNWX1c5eDluX2pPclA2bGRodkpkMnJuQk41N2V5WUh0WTVzbm9LSTFyUnd6RnJzUG9BVGo0VTloX3lDS0FNOUlCZ1p0emROTTVrNkJGWHo3VzhKQXN3OEZpQXpka2xWRHhxX1hfVlRQRkpWbG91aXpKUVY3UEFlU0RFamRRZDE4U045LW5EcHMzUkZSVjJRUktCSUJycGdHUGpzWkNtUE5UUnFUbHZEdkVqM0VSc044Q1RoWXJaMlpxSGdFNTE2Q1hhYWF5NDlQZEdBbmQ0dlAzM3p2TnZz?oc=5",
+      "source": "Benzinga",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T13:30:07-05:00",
+      "summary": "Wall Street's Biggest 2027 Fears: Cyberattacks, Sticky Inflation and Geopolitical Risks Benzinga",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "The Fed is fighting inflation with one hand and fueling it with the other",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZWdzMwUGtfQmNFekt3aGc2RHd0eXVUV01ZQ3R2eHh0aHUxSm82X3FtZnFKZkN6NWxROWREb0RhdHh4MTBONVRaQm94QTdjLVI2SE5WVHpkdXhzNk1Za0NjbUlibmpfTDBEaklmYWw5SFNHcEg1dmQ0SjBuMHJyLVRKNUQ2OVlfT2Nzb2xJcVhjdTBtdVZNVTExR1luTGlpaC1HdFNQb3dIZXR4bndLcHdRRDhBZGJ3Tnp1TQ?oc=5",
+      "source": "FXStreet",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T13:19:40-05:00",
+      "summary": "The Fed is fighting inflation with one hand and fueling it with the other FXStreet",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "The Week Ahead: U.S. Inflation, Anthropic’s Nasdaq-100 Debut And Santa Claus Rally In Focus - TalkMarkets",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3Q3FDTnJjelQ4bXMzSmpBZUJfNVo1MGcyOUdyZWduMm1uVkhhd18yM2ZnaGxEa0tmSFdV?oc=5",
+      "source": "Howl.link",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T13:19:00-05:00",
+      "summary": "The Week Ahead: U.S. Inflation, Anthropic’s Nasdaq-100 Debut And Santa Claus Rally In Focus - TalkMarkets Howl.link",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-20T13:18:35-05:00",
+      "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-20T13:18:29-05:00",
+      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Record numbers of people fly home for Christmas",
+      "url": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "feed": "Financial Times",
+      "category": "Markets",
+      "published": "2026-12-20T13:00:01-05:00",
+      "summary": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "The trillion-dollar gamble on America’s economic future is looking more uncertain",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHkwMVd0SlJpZlNJNmZma0xKdG53S0duaFJmbldJcXFfVWxZSWlHVGdWVElqQ09tOXR6UVl5WFdhUnN6QXBBWUlENzJwNXdRTW5Gb3M3eE5Gc3I4VHhTMWJJZ1d1YVZUa19Ja2Y1QVdmYThtWmFsVlNtMHhyT19CMS1qTURNaEdoN2t0S0xWMDN0ZVQwcTJPZGU5YXNSd1pfaTdRdThMZEw5bW9M?oc=5",
+      "source": "The Washington Post",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T13:00:00-05:00",
+      "summary": "The trillion-dollar gamble on America’s economic future is looking more uncertain The Washington Post Wall Street is growing wary of AI debt. Here’s what it will still finance CNBC The Deepening Challenges Facing A.I. Data Center Companies The New York Times Cracks are forming in",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Red Cat Holdings: The Guidance Withdrawal Is Concerning",
+      "url": "https://seekingalpha.com/article/4979296-red-cat-holdings-stock-guidance-withdrawal-concerning?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T12:58:14-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "A Frosty Housing Market",
+      "url": "https://seekingalpha.com/article/4979295-a-frosty-housing-market?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T12:50:46-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Equifax Upgraded To Buy As Case For Diversified Platform & Data Solutions Strengthens",
+      "url": "https://seekingalpha.com/article/4979294-equifax-upgraded-to-buy-as-case-for-diversified-platform-and-data-solutions-strengthens?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T12:38:03-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Follow Starship’s Latest Launch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVo2MFhvN0w0U3QwamVLNkU1ZGJXcGNoOGdGWGlmOHpiQjJNN3RNcDNjaUIzaTBtM0hMSm81ZDJ4aFUySjYtd0VRVnZyclBENERySEJtRk9nc1ZiRHZVVFV4ekdLTElUX1RVeDlrSmFvZG9XZU1uR0x0cHdlMWM4WVRB?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-20T12:35:00-05:00",
+      "summary": "Follow Starship’s Latest Launch Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "How did Ronald Reagan begin his career in radio broadcasting?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0pIdVI5WF9Kb2hJcXBiYVFKY1p3bmw2NENoTjdJT1hhUUJUOEIwUjRQQXpycWhxNkVFdF8xOHh1dXBmTDg5OHdSTG4zaW9Tc1AwZFFKeFcwVGtqWDBEU3RQbThJV0h6c1l3QVlsRnhDY0k2SzJGakR5LUV4emx6WHFtanlVY0twY1ZsbXQ4SVhHQV9xYzgyallpZG9XQQ?oc=5",
+      "source": "Britannica",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T12:34:57-05:00",
+      "summary": "How did Ronald Reagan begin his career in radio broadcasting? Britannica",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Costco's prepared foods ranked best to worst — and dead last is an oily comfort-food flop",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3FabDNCQUtoeTVLX1Bjdy1ZZmd3SDMyTGRnMDEtdE96dEU3TVZwRjNLYVJMVnVPY0c5dWhIREhxRk5mLVNZYmRGOHlDeFJiVGxxUDVmUHFpenVTem1TYjdZNXhTSFlrRmFaQTRLZDNiOWwyWnFoYy1ScWEtb1hodVdNUlBxb3pPcE1WYWphWGN6eWoyWnVmS3FPT0doU1hhWGFNRFZRQXg0VHfSAbABQVVfeXFMT1lZMFJ2YXlvdm5jNHBNRUFDamkzd2JqVER4NmQ4eGRXS1hab2E2cUdFTlZueTBUQ0szMU5ZVnl1dTZoeTEzUGVUZHE5Smc5Q0tTTC0zMUtLX0pHVlZUUklSZ29hT3hhQ0wxLWVwaFRkNjc4R2NaTkRrVHN2MFZOTU5TSmV6S0RRdUViNXhiemJ0UE1XRE5URVFUYWF6SnpURFVldVprT3hUSjhBQWxFOTg?oc=5",
+      "source": "Fox News",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T12:34:52-05:00",
+      "summary": "Costco's prepared foods ranked best to worst — and dead last is an oily comfort-food flop Fox News",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "GRNY: I Like The Setup Heading Into 2027",
+      "url": "https://seekingalpha.com/article/4979293-grny-i-like-the-setup-heading-into-2027?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-20T12:33:43-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
     {
       "title": "Nomura Real Estate Securities Fund Q3 2026 Commentary",
       "url": "https://seekingalpha.com/article/4979292-nomura-real-estate-securities-fund-q3-2026-commentary?source=feed_all_articles",
@@ -92,6 +557,21 @@
       }
     },
     {
+      "title": "EXCLUSIVE: Parts of South Sudan could face famine as early as this month, sources say",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-20T12:12:20-05:00",
+      "summary": "EXCLUSIVE: Parts of South Sudan could face famine as early as this month, sources say Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.8,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "The Market Correction Is Pricing A Slowdown, Not A Recession",
       "url": "https://seekingalpha.com/article/4979297-market-correction-is-pricing-slowdown-not-recession?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -132,6 +612,36 @@
       "sentiment": {
         "label": "positive",
         "score": 0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity'",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXJwX1poa1JtUnN1OFVEQTRUUWs3UDFuX1VxMFgtTGRxSkM0Z21aa0pqSzlDMmRDWlJnQXREbEhFdXZaZW1VNnJ3MWdILUtTZm1lVkZUeHNOX0hqWUNHX1luNjRHRXNGbDhfR0luQTMyRmRXVFMyVFZ6UXlGek11N21KZjl0clh3anU2UWhpaEY3cWtGQXo5UmwtejlLNFk0enAwT3RKSkxEU0NyLXNtWnVTOEFhOUV3?oc=5",
+      "source": "Business Insider",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T11:58:00-05:00",
+      "summary": "WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity' Business Insider WellSky takes home care platforms offline over cybersecurity concern DysruptionHub WellSky shuts home health and hospice systems after suspicious activity MLQ.ai Is Wel",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "French police detain teens over plot against Melenchon's far-left party, Le Monde reports",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDdaQVdkc3NQNjdTcHNaWklKam1CalF6OTUzSmVJVUlQTVdXbG56VW1GN2kwajA4X3ByYzhxX04xam9ndi1hb05yQ0h3WkpYelNfN0JxNmFQVUxPbjVJNllQci1VZTF0YmlJSGdQdGp0N1RyclBJZ19HZmlmRVhiaXBnc0lMd1BYU1dpOTA3bkxYZlBLTXNWWDBsM29qZkdBdmt0NlVna05IOFdfSm5vWHNEZ05nZFh5RGxZcmJTZjJ6TVlBWlhFRWFhYlkteFQ3QnpOVQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-20T11:56:11-05:00",
+      "summary": "French police detain teens over plot against Melenchon's far-left party, Le Monde reports Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
         "relevant": true,
         "v": 2
       }
@@ -212,6 +722,21 @@
       }
     },
     {
+      "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2026-12-20T11:30:02-05:00",
+      "summary": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "TOPW: Stable Stocks, 1.2x Leverage - A Counterintuitive Buy Case Takes Shape",
       "url": "https://seekingalpha.com/article/4979288-topw-stable-stocks-1-2x-leverage-a-counterintuitive-buy-case-takes-shape?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -249,6 +774,21 @@
       "category": "Markets",
       "published": "2026-12-20T11:10:44-05:00",
       "summary": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) Space SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today Space Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16 Spacefligh",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzRZZ1pHNjdFU052MXRZUjQ2VEpZelNacmRjaGZWNmU2TDBtTkxjYlZpNHUzd1JfbjVJbzB1bzcwdVA3YmJGWWVieWpjYlcwMVVfNVA1amx4UHlXZEVSMWlNSW5HWTVvNkYwM0diZG5RLUl1bS1DakpCSHhfbU1lb1VCSVpXWERiSmw0UHpvZFlodE1XbXhZ?oc=5",
+      "source": "Gothamist",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T11:10:00-05:00",
+      "summary": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills Gothamist Hochul Vetoes Plug-In Solar Bill Over Safety Concerns The New York Times Balcony solar gains legal ground as US states pass new laws Yahoo Home Solar for the Holidays: CraftStrom Makes Plug-In Solar Even",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
@@ -302,6 +842,21 @@
       }
     },
     {
+      "title": "Which Supreme Court justices did Ronald Reagan appoint?",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNck1pajF6dFdHMXNQYjFBMVFUR0dZZVpQREJfdnlJeWRDeGRFaTJQNUhnRjhRR2F6ekYwRXJNaTJrQnhYcWJ4eUZtMFRsWWVpb0lJcVY0LWNaOVdlbDdRd0kzN0Z1MUUyWUtDazB3dkJSQ2xSUDdvd1lZVDIzSlI1X2V6NnhucWpqdFdCLVB2eVpJdUx6eFE?oc=5",
+      "source": "Britannica",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T10:57:02-05:00",
+      "summary": "Which Supreme Court justices did Ronald Reagan appoint? Britannica",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Which economy did best in 2026?",
       "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
       "source": "The Economist",
@@ -313,6 +868,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Byron Donalds says Florida has to be ready when Washington tells states to do more with less",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYU56V0djdDgxV3ZJeTdFWEZHNUNZQUhtaURMRW5McmUtWkd3TGhrSFpOZjZyVDgyU3pZeTFHZ1RPVUVaVUptSXdKdXlIMDJUOTdyblBnSkt0X0VKbVZkZldXMUY3Q2ljTVp4VldYMXNLaUJKS1g2Y0JNekswTlZsRDFWb0tWODktZVZiTHlnbWE2QldwUlRnd2hOSGJwTXg4VXZlYUlSczZBbFpFVnVLdmxtZTRqZ0VPNXFCV3Fn?oc=5",
+      "source": "Florida Politics",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T10:54:50-05:00",
+      "summary": "Byron Donalds says Florida has to be ready when Washington tells states to do more with less Florida Politics",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -478,6 +1048,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "US Congress Passes Sweeping Reform Of College Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzlaMS1yWTVqU3pQb0F4T1oxNFcwQ0VZdkUwOFY5a1JKN3RwZko5amNTdThzYVNaOXpXaXFOWnJpSWtzNTVHSUNTOGJxNnBwR2NZYTdLRkl0cTVIN09iYlNkdkNHU0pMX0M1dk9obm00aUF1OWlJR3g1b1dZcVlMSnIzaUdYT1VIU1MtQ3huQlNfcVMy?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-20T10:06:00-05:00",
+      "summary": "US Congress Passes Sweeping Reform Of College Sports Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -782,6 +1367,21 @@
       }
     },
     {
+      "title": "China rates, US inflation data to test thin holiday markets",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZk1pSk9XcVZFajhoUDhCNUNEaHo5LWJ1OGQ4SzQyRjgxSkI4Y3JOSFZEdHI0cFQ3bXVwWFlZU3RjemttaEpsd3Y1LW9wZTN5aVYwNHB4MW1mNUkwSGNQc3dTQTRfc0drV1BNdE56aERGODljYjRBeEVIdWZWeGJ4b0N4anNTcXl3LUdYemtTY2ZNSHRKYUM1cVFhOWw?oc=5",
+      "source": "China Labour Bulletin",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T09:03:58-05:00",
+      "summary": "China rates, US inflation data to test thin holiday markets China Labour Bulletin",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
       "source": "Guardian Business",
@@ -868,6 +1468,21 @@
         "label": "positive",
         "score": 0.5,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Secret planning ahead of massive Amazon data centers in WA sparks fury",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlJ6UHo4NURaVlpaWUZXdEMtdko5ekowUF9HME1tQjhIRWlIS3daYm43a1hWRkYwelhfc2FyVTRSTElENUxHS3RfY0l3Ulh4blBJTUYtX3NUMlhiOThvd2hqVXg2SHotNnpxbkR1N3pFZ2NMYjh3X3hZRy1NYkdVUWVIUUI4VFBRcXMxZzNPVkpvRjI2amFfcjVLN0p0VzNtQlNxS19BdUY4RlhnS29zbzd4eHg5UTFtX3B1RVVfcExHNWM?oc=5",
+      "source": "The Seattle Times",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T09:00:00-05:00",
+      "summary": "Secret planning ahead of massive Amazon data centers in WA sparks fury The Seattle Times West Richland tightens rules for data center development Nonstop Local News West Richland Amazon Data Center Proposal Draws Resident Opposition Hoodline Leaders take data center questions on ",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1127,6 +1742,21 @@
       }
     },
     {
+      "title": "America’s Foreign Policy Is Back Up for Grabs",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVRIenhoQTczYnZIQnFSbXI3RXdHMGlOWDIwZklMZGZDQmFsME01VjVNZjhfWHJIS3lyNGxkRE11NDVwZHA1anlxc2lkekYxM1dIdDBEcldhaXZKdVZ2SThLdzFjNzdzZElYSm9pd2d6aTA1VlMzaEM4Vzk5TUgxZ2MwNzVMZHI5cklqTWtHVEZkcHptN2g4QmR2WUtIbHp5?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-20T08:00:13-05:00",
+      "summary": "America’s Foreign Policy Is Back Up for Grabs Bloomberg",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Running shoes are booming. Wall Street isn't sold",
       "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
       "source": "CNBC Top News",
@@ -1242,6 +1872,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "France To Determine Presidential Election Dates 'In Coming Days': Minister",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdW1qUVdncmNmYXFQNG1sRGxjYmw0anp0M1NRT2NRQU5jX19FSk8zZ1FqOFVaM3lPMElEeXFnV1d1ZnhWU3p5NDdlbkY4aWdoTEJwdE9yMmR2bnhzYTk4b3V3LVFLdXAtUUEtTjVDUXNUU3FnYlI4Z1ZFRUpDZTFrYmZ2NEt1bURmRU03Qzk3dl9VaG1DWGgwX0dHU081UHpDbkVDWUpBWXBvbGVkYUE?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-20T07:45:00-05:00",
+      "summary": "France To Determine Presidential Election Dates 'In Coming Days': Minister Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
         "relevant": false,
         "v": 2
       }
@@ -1382,6 +2027,21 @@
       }
     },
     {
+      "title": "The not-so-merry math behind Christmas tree farming",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16M1B2aGtrZWIyMzVSVkRlWWVDWEszWGVJVVdROVRvTWFRbkF0cVRUVDhSYll3VGk1TVhvSW0zbm5Bb3VqaGZldGt5MTViTkFpdDVpUG1DYm9oM2VPaS1RdkNBeFIzRU1sbTVUaHVTUGxPclc3?oc=5",
+      "source": "Axios",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T06:36:43-05:00",
+      "summary": "The not-so-merry math behind Christmas tree farming Axios Why your Christmas tree may cost more this year: 2026's record diesel prices Yahoo Finance For Christmas tree farms, holiday spirits and sales stay high — even as costs dash up WBUR Real or artificial? Why the cost of Chri",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Navigating rising interest rates in Saudi Arabia",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUjBKdk9ZMlNUTU5rcFE2d1NGY3dqb09aRS1fSXR1cDJnQjlHNW1JMDZRd0trS1dtU21rMnhabGZkRjdGS3d3ZUhrbkl4LUxLQzIybzNnYVcxamphZ0w2RmJ3NjVnd3BIemZ4Z2xnbkM5dGRyYS1hSXZmeXpFNnhSRFNOWU1EbUVRV2g5dzA2UjlmVkdp?oc=5",
       "source": "Arab News",
@@ -1442,6 +2102,21 @@
       }
     },
     {
+      "title": "Over 120 Migrants From Myanmar, Bangladesh Found On Thai Island",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdllHa0Z2a3dUZWpuV1FnV3ZtR2xFVnZyX2ozLW8yTUFQZHpIeGllenc0dDd6aDVVOU4xd0xKWmU3bkFKQ2lQeXNubmFBTEdScGx1Y01Jd0FXSVpWSDZ6ZTZ0UkJrSDRZbmc0N28tbjdNRGdNWl81aks0RWppRTRFZWJ5aFZBMTZ5X3BEZHM4dXJyS2JHby1UQURGcG1rcHU1YUE?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-20T05:57:00-05:00",
+      "summary": "Over 120 Migrants From Myanmar, Bangladesh Found On Thai Island Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "China taps more copper concentrate from Russia even as total imports fall",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVZ6czBITzFtLXVNbmRZQUdTYjhQOU80eXpVdXlQQ0RpVzQxTGp1a1VLMEFtdUF2OWdhZGtDeW84bnByYmJfNXhPRllRcVowTUhIeGd4Zm51elJ2X1JSV2R4ekNWNHBIS3ItMDRSQ0c4SE1TRDdsWk9JVTJOSFRQSHNWZXJHWWZxZmRFTzJVdDdGMUF2dk9wcl9DMTFXZXhqMzk5dDNIUUs1a3ZhWkJMWFJReE42dkZTLU5Wdmt3?oc=5",
       "source": "Reuters",
@@ -1453,6 +2128,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Nike’s Comeback Remains a Shot in the Dark",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHB3V3NWcVliZmZ5QzZWMWdRdlRoTFVKLXNqRTFSUHNKWVJIZllIQ2pNMXF0eWFKcGVneHdUemtTdWNrTGEwbWNEOURtVHZNTUcwcnl6a3dBa0IxQ2wtRUg4YzRKQkJYa29FRFlZd0RyWW9odUVVN29tbUN1dHZuYkdMTXFiUWZuTVBsdmZGVQ?oc=5",
+      "source": "WSJ",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T05:31:23-05:00",
+      "summary": "Nike’s Comeback Remains a Shot in the Dark WSJ Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing NPR Nike Reveals New Details About How Jordan and Sportswear Are Dragging Down Results WWD Nike's CEO is flailing as consumers yawn at its products Fortun",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1483,6 +2173,36 @@
         "label": "negative",
         "score": -0.6,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "He Couldn’t Bear to Let Customers Go Hungry. He’s Paying the Price.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yMFYyNHQ2RWFRZGk1czBhMWpGRXNEYXZuYVZHTE94RV9aX2xtVVpxT08xOFotZFVEVEZCWUlaY0JQSUFMc1RXc2w4eE5mdXFxRFp4cHhMNGcxbXh0YVF2MzF5Z281eUZGdXdhWGprdlNPZXZHZlh2S0pqR0o?oc=5",
+      "source": "The New York Times",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T05:01:39-05:00",
+      "summary": "He Couldn’t Bear to Let Customers Go Hungry. He’s Paying the Price. The New York Times",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Nightmare before Christmas as cyberhack hits major grocery chain",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOG9HTmZmOTBPNzBlM3JGOHJCOWt2TkUxb3daNzA2X0F0b2xqTms4MlJEMUs5cl9wal9rUUlvVlFvWjNPajFxY2hlTWJYOHNDR2tMWTZBWHg4YzhZdFozOTRXa3hQb2RtZEVHX3RndkMxbnRWZlI2UlQ5ZjRaLTI0c1Iwd1JVZDRuWW1lNjFaMHRiN19M?oc=5",
+      "source": "CNN",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T05:00:21-05:00",
+      "summary": "Nightmare before Christmas as cyberhack hits major grocery chain CNN How cyber hackers stole Australia’s Christmas Financial Times Australian retail giant Woolworths says hacked websites will be down until next year BBC More Than Half of Australia’s Population Was Just Hit By a M",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1528,6 +2248,21 @@
         "label": "negative",
         "score": -0.5,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "17 Wildcard Possibilities That Could Define 2027",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FEbUdUNmU0YTlRWUlqUFo3X2JXMnBxUzdLODMwc0s5dTdKc2pNbXB1dnI1b1RlU3hyNTBheV9MajNWUkZEREM4ZHRISEdVMFlvNDNWOVQ4M3B6Vk9xQXFvVkwwdDdiWXM0OXp0UWJRUTF1ci1kUGtidkQyaDlWdGVvMmMtUGkweVFIWHA1UG5wRk84clZEaUM4eExPX240aS1mcQ?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-20T04:00:01-05:00",
+      "summary": "17 Wildcard Possibilities That Could Define 2027 Bloomberg",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1602,6 +2337,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Indian central bank hikes rates more than expected as inflation bites",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XRERjN1dxNUctVFdyYkRYNl9YMFdHZmpJUlZ2LTRnaDdzQktucnA3Y1FQYkVhY0pvWG9RTkVrcXhrNTFYelVqeUp5dw?oc=5",
+      "source": "AFP.com",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-20T03:23:46-05:00",
+      "summary": "Indian central bank hikes rates more than expected as inflation bites AFP.com",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.8,
         "relevant": true,
         "v": 2
       }
@@ -1707,6 +2457,36 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlV5QWVLYmhVV1hEbzhOYzR2Um1rdVpmaXVMSXI4NTRQdVNZdUV5ZzZkUi1wbkpVM2pzSjVrT0EzTnVYWl84ZWdHalN5bU5lZksxV2JkcGxSejlZaGJsVWVZWkFVa0Q0RVY1dU1RQW40dm0tbFd3aGtXN0hZcTd2ZFhiYUc0SEJhTzhHZTN6MGFSZ25iUTRJVzZnS2VFbmozZ01yQjNXVU1tQ0gySnpZ?oc=5",
+      "source": "The Washington Post",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-20T00:32:35-05:00",
+      "summary": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing The Washington Post Hochul Vetos Bill to Ban Surveillance Pricing in New York The New York Times With Veto, Hochul Puts Her Attempt to Blunt Surveillance Pricing Law Out of Its Misery Gizmodo Gov Kathy Hochul Pla",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "US Believes Russia Was Behind Serbia Explosives Factory Blast: NY Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1JMbnNqMzRTRDZSaWpOZy1QVXgyT25OQ3NJaTg3dzRCSVJieWVhNno3RzFaTmFPejZCMlllaE4xamdZVXlvU19vYnlQSTVjSXBhbGpOdUR1WEQyZkxPclRLWXRNQmd0N1Y5LURSVzZqTktTd0dQWGZDNmxsZ09hV1kybUt6bk05NVRpZVNfSWxVS2ZYVmR3dVFHNUgzYXQ5V3hEWjY5aDFXblps?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-20T00:16:00-05:00",
+      "summary": "US Believes Russia Was Behind Serbia Explosives Factory Blast: NY Times Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
         "relevant": true,
         "v": 2
       }
@@ -1862,6 +2642,21 @@
       }
     },
     {
+      "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWtYVmdqYmRFY0ZYZmRNbWZsUlRBa3ZrUnFqdE5pOFJiSG9QczAxSGJpVm5BczludkUzV3FRYjY5WllDRU1JaVNxUDRaa0dTbW1BbTV5Nm1mRWlXaWJlNGc2emJLcC1XNGtVVmhzYURiNGt3bUJadnJCM1ZsbVYyRFVBMU5UMkduOXYyU1M4QkkzQXJFTlV3OU9VUm5RRkRCdkU4NWx3?oc=5",
+      "source": "New York Post",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-19T20:39:00-05:00",
+      "summary": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price New York Post The Trump administration can’t escape Nvidia: From the Politics Desk NBC News An opinion column argues Nvidia’s stock decline... Pluang Trump administration tethers ",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock Portfolio's Performance.",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGdOZWtsRS1ZWWNRNnlaX3RnaU14SlU1dFM3YktucmpuZzd4eU9nb0tCdlpSdTFlWGNoN080VmlYTl8yaXV4MmRZdTJKbWhMcGJKRXNiOVNGVHk3NDNkMjRyQkNQQnpWeU5rakQyV1phUGRBZVQ3cDh6LXByUm9leTE2M3dJS3FkUVRZRlU1WllXWlBfNUNudHZKVVdwcHdJ?oc=5",
       "source": "Yahoo Finance",
@@ -1933,6 +2728,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-19T19:00:00-05:00",
+      "summary": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.8,
+        "relevant": true,
         "v": 2
       }
     },
@@ -2027,6 +2837,21 @@
       }
     },
     {
+      "title": "Bank of America rethinks Anthropic stock ahead of 2027",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWlpGN1pvbW91aEFXbl9xNGNuSWk0Y2NTQ0wwSHBpaVpUSVczZEZmTFNxN21CZ09zdzlPMGk1dDZtaFk3TU1CY1BwQmd4S25hVHRQNW1yNEU1TXFGSzBXbDhGOUJnNmtzNlVjY21JZmpXcDFqYmhEcHBTV0pBYnYtWlFILWpBaVV0T1lSdWZTRDFKNGExUkJuVjBVU21qdw?oc=5",
+      "source": "TheStreet",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-19T17:03:00-05:00",
+      "summary": "Bank of America rethinks Anthropic stock ahead of 2027 TheStreet Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC Anthropic market cap tops $2 trillion as stock soars to record high Yahoo Finance Here's What a $6,500 Investment in Anthropic Stock ",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "source": "MarketWatch Top",
@@ -2038,6 +2863,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Israeli Forces Kill 11 As Hamas Accuses Eisenkot Of 'Blatant Disregard' For Gaza Ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaHNPWTNqaDNjeXJ6X2VTbVFualZ6VnZDZHV4VXRxQ0NVQnVadGVyLUpleGxQNnM4UmFQd0Jyb3BId2lPUFpuTE42cTN5M3h1MVc1YkNiLW14N2pabGZyV0FxdS1GOTVvOHdVYzJiTGhXX3RSLWFuVmt5aW1YM3NpUjNzS1EwVXRra1lFYkR0NUY1SDhmUndGWThIdE9LQkp6Smc?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-19T16:37:20-05:00",
+      "summary": "Israeli Forces Kill 11 As Hamas Accuses Eisenkot Of 'Blatant Disregard' For Gaza Ceasefire Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
         "v": 2
       }
     },
@@ -2097,6 +2937,21 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5",
+      "source": "TechCrunch",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-19T15:43:28-05:00",
+      "summary": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ TechCrunch F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties The New York Times Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at ri",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
         "relevant": false,
         "v": 2
       }
@@ -2307,6 +3162,21 @@
       "sentiment": {
         "label": "positive",
         "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-19T11:00:12-05:00",
+      "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible Bloomberg",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
         "relevant": false,
         "v": 2
       }
@@ -2867,6 +3737,21 @@
       }
     },
     {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "source": "NPR",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-19T05:00:00-05:00",
+      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety NPR We’re About to Find Out Whether AI Companies Believe Their Own Warnings The Atlantic Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development Yahoo Finance States Sue A.I. Companies Ov",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
       "source": "Reuters",
@@ -2878,6 +3763,21 @@
         "label": "negative",
         "score": -0.7,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "'Yes, We Cannes': French Right Finds A New Free Market Star",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUJMc2FDeXJaejdKaVFsNWZhTFUtRE44eEFyNmRHc0h3SzBLMzF6V21SVFVkUzdhZTRJSUJMUVpoMGtuRGFEeWZXTHdLeXExSmdTTUQ3ano5MDlSV3FTR1JQMVJnd2ZWa2tULUs5WElBRXpNSkpyeGNtdWwxaFJUU0lEd1NGQUhPUWtkMDJnTXNvSVV5cVNaag?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-19T04:39:00-05:00",
+      "summary": "'Yes, We Cannes': French Right Finds A New Free Market Star Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": false,
         "v": 2
       }
     },
@@ -2957,6 +3857,51 @@
       }
     },
     {
+      "title": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3E5eGM2X1FFRGFMQ2haaWNPNERVYmFteHdXWmF5TEVsQVpJSW5IX1VtZXJHSzB4TS1wYkhWenV3bFlnWllkbDhxczlZU2k3X0dfVlVJZWFDQmt3RktveU5Oc3pPbmk1aWRnaE54bllkMHNjUmx4aWxoUTlfckk2WGZPeURzUHNGZVRxT3ZEUEVRS0JLdXI2MVltMnNBNS1VZ0h5c1lzT0NuanFZRmVjTjZR?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-19T03:30:00-05:00",
+      "summary": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Macron Earns More Than $1 Million In Second Term",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXNtaWp5WjlTUktCcW80UWNkeDhqVlFJbTFXLUd1SmhleDZkcFc0Mlh1c0xvSXRNYkhEc0xXdUdOMnRYaTJJMjlRYjZ5RjhYMWtYTW1CQ0U5OGVOcFF0WWcwNmxldTJVa0FnNnp3bFc4Q1g0NVMxbklCUUdpVjBWSTA4cTZWWkJMc0NIS2FR?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-19T03:26:00-05:00",
+      "summary": "Macron Earns More Than $1 Million In Second Term Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "BTS Offers Condolences Over Killing Of Chinese Chef In New York",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMThFcEFTZ2hwaGtDNzVUemU2emloc2xBaklnRmp1WjFTY0E3ZWZvSDZwNmc2V01YY01zWTJiZXpGV1BRblo2MUdzenh6YWxFX0d4bGVNLWVyc21lM1RCNjB2Y1JRV3FYTUxaRnVIYkZJb1k1TFZkdlo2bDc1dUZOMnJBdlBTSWNaVC14cjl1YVMyNGJfeC01VkF3dGxjRVRxTWI4?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-19T03:06:00-05:00",
+      "summary": "BTS Offers Condolences Over Killing Of Chinese Chef In New York Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "AI anxiety moves from layoff worries to existential fears",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
       "source": "Reuters",
@@ -3028,6 +3973,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Nvidia Board Discloses to Senator It Consulted Trump’s National Security Officials Over Jensen Huang’s Return: Report",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUhnV1M3QXkxbi1CVTI2RFVRVFlzWVk4MG4taktWZlJyWS1TdkF4Nm5mRXN3OEdmUTFIVHFlXy14WkN1akZfTjJ2ck80aTdYbUtvc3g3UXY0ZTNoWlBhYVpaQkVYa1pwVWNYVG43cUt2Y2hCLWRzRFBJbFFfNEZNRTBvUDk?oc=5",
+      "source": "Benzinga",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-19T01:26:00-05:00",
+      "summary": "Nvidia Board Discloses to Senator It Consulted Trump’s National Security Officials Over Jensen Huang’s Return: Report Benzinga Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang NBC News Nvidia’s Board Tells Congress It Had to Bring Jensen Hu",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -3122,6 +4082,21 @@
       }
     },
     {
+      "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzU0Nm9WOWVfUEM3c3FIaWRJWDJyRjZ5VlVnSWRfcmJSRUxQYm5obGNTcmlpdEQxSzg0RXBsVEtjRGVJZ2xGN3ZSWTJGVmV0V2c3V2xUZmIwNVRVamllSlAyMzZOZTRuRUcyb1NDTU9aSnR5NUtwNmhOdG1SOUVIZFRncW1HVTdsQVRrUExERWhPcDQ4bEN0c0ZsWTJ3TXhSVXliRnpkcnhxYnljMC05cQ?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-18T23:52:00-05:00",
+      "summary": "First Brands’ Trustee Objects to Weil’s $165 Million Fees Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "source": "CNBC Top News",
@@ -3167,6 +4142,21 @@
       }
     },
     {
+      "title": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVBpTWRhYzNycnJiNDUwY2VnQXZwRndVZDV6LXktM2R4ODNFLVgxb0V3OXMxX0pCejhRZkhIWkkwd3JSaWF0Szc5QS1pcFVnenc3YmtUVmVUOTh1ZDRUc2lMQkFHUERCZGxydjRnUEpPODc4T1JManBma01hSTVmQ0JfWGRQUy0xQ1lLY1RQZDUtb1NOeW9GSlJtZG1TSzJtTmx3cXpQQWxOTWwzRXpmblpzdTkyQQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-18T22:33:43-05:00",
+      "summary": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
       "source": "MS NOW",
@@ -3192,6 +4182,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVU5TjNSNUJrQUtIOEFCcG5CWFh5REY0LWpiSjFiY0d5SFNlWll6OFU1Sl9OZ3hqNjk4U3FBS0JHNl84MUFKdkdJdHVGNVlhcS14Nk5FcThMZUV4M1hGX1AxclR4V2RMSlpfTjUtNFBtZDlqeTF5akl0VV92S05DSXhFVVFDZXdWanhhQmxSRmhuQklNNTJHQVhwOS1uXy1JdUtrRHppWXkxbFB2TjBsalpwQV8?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-18T21:11:00-05:00",
+      "summary": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute Bloomberg",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
         "relevant": false,
         "v": 2
       }
@@ -3282,6 +4287,36 @@
       "sentiment": {
         "label": "positive",
         "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEdTZG45NTZOb1hUZlNwZ19EaW9RVHpzYW1nUzBZM3JyazFmODZ5cjNIOFBnd0ExQWRYQ25xYkEzZTA2ekg2RFJnaWFpWWlRSERxR3JOeVc1RUxYMHcwbWlMdExGM2ZtZXJRM2h1eU5kaUJtejY2SFZFSVloVmlEdUlSZS1kekxtUDFlUXZweVE2cXZYU2lnbmw3OHhTS1FSN0o3ZlBhWHQyVkVmRURCSkpxVQ?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-18T20:13:00-05:00",
+      "summary": "Tesla Falters in California DMV Fight Over Autopilot Marketing Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Trump-Xi Bromance Is Masking Risks for Southeast Asia",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTNkUE83cmotTlphQUxPZkhodmZoekVZTFVmQUxNSGhIaTYxQXh2MTB5cWRKd296c1hVbWo4blR5dWtnUmdvV05rRDZJR1RvZ3FMY1NVUTg5T3A4ZkRGQ2tkMW8zbEJCZWNwa3ZsRk8xd0xfU09fWGE4Qk84Y3VSeEJzbHlOekx5cnZWeEFvQVVTNGRhRzAzSEJ1T0dSTGRuRVp2NktIMlRjNTNCVGpUWnBkaw?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-18T20:01:22-05:00",
+      "summary": "Trump-Xi Bromance Is Masking Risks for Southeast Asia Bloomberg.com",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
         "relevant": true,
         "v": 2
       }
@@ -3542,6 +4577,21 @@
       }
     },
     {
+      "title": "Rihanna Home Shooting Suspect Used ChatGPT For Planning: Court Documents",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR3ZJWFRXZ0pwbGpMVEQwUzA3M2p0QUxrck1pQ0RnMjhQMUlQT29JX1J2MngyRzU2V1ZxTzBaUjRyZU5tc2liN1FIREtrYzZ1VXZpVW5VZ2NNenRqaHNudFEwcG5oeWlPUHZlcVBfT3RGM1pibWx2UTdQLTllRktWWEw0eThQSXpHODFpNEU0bVBDZGlJYW5EYVd1U2JPYkZjWldwWE9tVmtUZHRVR2c?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-18T17:39:00-05:00",
+      "summary": "Rihanna Home Shooting Suspect Used ChatGPT For Planning: Court Documents Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Apple and 4 More Stocks Get Analyst Attention",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXdxanFFUXpleDlfRzVWWHo0bFBFeTNGdXhOd3JFdjN2OUQ1a3I3dElyQW1kTjhHaTBtWC1xMkRjaDRUV0JJYjhBZXdFOElFdS1FOUs3RXBlNmRJbzduRzUxdGtDelFyc3ZiVnBmb2NOZFJ0Mmo5WTVOSmh4emF5VVU1Mk5ocHlHVWluR3ZLZFM?oc=5",
       "source": "Barron's",
@@ -3677,6 +4727,21 @@
       }
     },
     {
+      "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczZ1YkRvRFR2R2pvRHFNWTZmQTU3Y1hXWmJiVmJsZ2JYS0ZISE5sWTc0VzVnakRxTi0yaXVNTkt6c1J6ajVqX24tSzhxOWhwWThZOVRJRy1Ka3Y3cEhqS2FoSGtLQWF0S1hXZlpyVGdBVGs2LW5SM3NfNG5mUVRXUERHck9zMXNWZ01uYy12T2JlcEdjVVpMcDd3Y3V6dHhCbi04cWl3SWdpT21peUlwTHFOZw?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-18T17:15:33-05:00",
+      "summary": "US lawmakers press FIFA for details on Netflix World Cup deal Reuters",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54R0VMT1AzVktxbU5TYmdkbU5qMEp5TGtfUXZCX0w5ZnRGRzd4VFZRWWxDeHByakVGZHAxa3Y4ekhXcU0xMWF1dFNURF8yUTRmOGllMnZJTmFhd3JDX2xnZ214UEk?oc=5",
       "source": "Barron's",
@@ -3702,6 +4767,21 @@
       "sentiment": {
         "label": "positive",
         "score": 0.7,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Quest Diagnostics says over 2 million people hit by October data breach",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9Sd2drOGFBY3BYWWxCdkR0V0Z4d2lNeUJkRDZrNGQyNHhVTkkzR1Z0YXdMR1NSdEE1d1NEVExyMzUyc19mNlFfNnNqTC1zUXZTYVA4aUdyN05oRnNLODVTRHZCLUVORWFfMWprb2U2eVNHX2hCTXpzMjFLcXlRNzFfZTFTc2RFcGQzeE9TRF9QbGZfMndmaldRV2dDaGdPaHc5ckJLb19NNWdNdmJPOFYxTERXazVHWDI4TnRfYl9TUQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-18T16:56:15-05:00",
+      "summary": "Quest Diagnostics says over 2 million people hit by October data breach Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
         "relevant": false,
         "v": 2
       }
@@ -3887,6 +4967,21 @@
       }
     },
     {
+      "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-18T16:23:19-05:00",
+      "summary": "Congress Is Poised to Take the Lead on AI Regulation in 2027 Bloomberg",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Family Bailouts Are Causing Americans to Turn to Debt or Raid Retirement Accounts",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWFZpRElGZExIbFVIbnVJOHN5WWE3NV96ODBfX3VjVDl0aHBjc2tWcmxwaG9sd2V1TVlMbkcxalY3Uks3MHJzdHByWTZlZkxDdUdLek82Ni1xVUQxaEZUU0FENVltdnJUSFdta1V1TEpyUEVfdFJKYWUyZnlpLVFpRGVwS0xndVMzTlNNaHVQd3UyVWM?oc=5",
       "source": "Barron's",
@@ -3942,6 +5037,21 @@
       "sentiment": {
         "label": "positive",
         "score": 0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-18T15:45:34-05:00",
+      "summary": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
         "relevant": true,
         "v": 2
       }
@@ -5634,6 +6744,21 @@
       "category": "Policy",
       "published": "2026-12-15T07:38:58-05:00",
       "summary": "CAS Overview Treasury's Bureau of the Fiscal Service (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Card Acquiring Service",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1lyNENVZk10elhWWlhZMm93OXJzNzc3dFN2Zmxkd1p1VEozcEg4MU5CN1dHaGJmMTRKN0Q0VFhnWU82WlhDQ0FWUm1OQXRtMWQxd2xiYmNFSENlemVZVHJCak01U3FhVERzSmxtTkhiSlU3eWNzTGI4ZEVCbjFJQ0JoMA?oc=5",
+      "source": "Treasury's Bureau of the Fiscal Service (.gov)",
+      "feed": "US Treasury",
+      "category": "Policy",
+      "published": "2026-12-15T07:35:45-05:00",
+      "summary": "Card Acquiring Service Treasury's Bureau of the Fiscal Service (.gov)",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
@@ -8612,6 +9737,36 @@
       }
     },
     {
+      "title": "Import/Export Price Indexes (MXP) News Releases",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52azB6bmk3UlR2cFRldFhhb3dVQTItT0FMRi1hME9PUWZaYk1WejNxSF8teUhEOFRxQ1hzUlFGQm14eFg1OHBPV2NFNk5fbGJTS1NxZlFKZXJYbTk2MW5DYVFCSkM?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2020-10-27T15:31:17-04:00",
+      "summary": "Import/Export Price Indexes (MXP) News Releases Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "US Stocks: Upgrades and Downgrades | Market Data Center",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmeVJSX0dPN0pLUnhGR09EbThrcDRIamxlVGVlMXJEMGJ0TlRCWldSVEhRRnFHZ0NjU3BTcUpCcHlEbEZ5MEk2dnBmUHZ6ZVZDcDFKTGdZVjc5NUd3bGlfM3J2clpMQ05pa3dORjlEZkx0cFU?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2019-07-23T18:13:35-04:00",
+      "summary": "US Stocks: Upgrades and Downgrades | Market Data Center Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Data Retrieval Tools are Currently Not Available",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kSUlVblR6a3F5blZheFk0ZG8xRUJhazgtQUE0ZDhaZ0pKU2dsc0plejQ0NE9DdFNOM1NYTTlWTlcwd0I1NjVXQU10SQ?oc=5",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -8627,6 +9782,21 @@
       }
     },
     {
+      "title": "Employer-reported workplace injuries and illnesses in Hawaii — 2025",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ1hmUjU1TnR0ejVIbTVjWVZZd0hla3ZVdDVKNWV5Zkc4Rzk1bUYtcThuSnNfRnRzV3QybENqaF9jSUJYY2lBRzhTX3RZUXhXeFlTX3gteXhCMnAyR3A5ZWRHVXpweXZuWHRKVFVBcHBpS3lYalBZU0xFbkhISVpNandjbXhjUGtZWkhJRkxncw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-23T20:09:03-05:00",
+      "summary": "Employer-reported workplace injuries and illnesses in Hawaii — 2025 Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Nashville-Davidson--Murfreesboro--Franklin, TN Economy at a Glance",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUjZub3drZjdWSDlWYl9NV1ZKbmJwamMtUkY5VlZhM1liWFJGeUlrdWhKZXdLdTlOYmlmMC1ISUVmRnk4SDdBUFJ6LW1HeC1JX3pmdl9RSWhELWxY?oc=5",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -8638,6 +9808,36 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Denver-Aurora-Broomfield, CO Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03NzVNalBpcmFCSk4xR2pRWUlGdW1fNlhpYTZiY2lial9lNkVxdEZkZjdZMUZoUEdmWVlLQ0hCUUttVnU2RWdGVG1sa2NwU0pNZVNWNk8tdTc?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-16T03:32:42-05:00",
+      "summary": "Denver-Aurora-Broomfield, CO Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Bethesda-Rockville-Frederick, MD Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LbFpIT0Yya3JMclFXQ1Y3aWg2aW5vUTRRWVRhRkhNbnlqaE1hODhDMHFmQS1TTUhiTDdzZEtCbFp2cmJ2QUV2SmMwLUdXaDRqbHJQdFd4dUpxZw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-16T00:53:54-05:00",
+      "summary": "Bethesda-Rockville-Frederick, MD Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
         "v": 2
       }
     },
@@ -8668,6 +9868,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "pub/time.series/la",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PWFZheWZkdzNWUDg2SXBubUFCNzM5akFLWjVSTVVPQldZRERfQ0plOUtOUjZlT3VSR0xiZ2hWNlFXV2s0NUVnVlN4ZFU0NThVSDhkNnFvSQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-11T16:41:11-05:00",
+      "summary": "pub/time.series/la Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
