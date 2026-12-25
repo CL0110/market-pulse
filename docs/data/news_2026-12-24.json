@@ -1,51 +1,411 @@
 {
   "date": "2026-12-24",
-  "generated_et": "2026-12-24 16:54 EST",
-  "count": 655,
+  "generated_et": "2026-12-24 21:09 EST",
+  "count": 708,
   "by_category": {
-    "Economy": 155,
-    "Markets": 369,
-    "Policy": 131
+    "Economy": 167,
+    "Markets": 402,
+    "Policy": 139
   },
   "mood": {
     "overall": {
-      "index": -31,
-      "positive": 70,
-      "negative": 132,
-      "neutral": 153,
-      "relevant": 355,
-      "scored": 655,
-      "total": 655
+      "index": -26,
+      "positive": 82,
+      "negative": 140,
+      "neutral": 160,
+      "relevant": 382,
+      "scored": 708,
+      "total": 708
     },
     "Markets": {
-      "index": -15,
-      "positive": 53,
-      "negative": 71,
-      "neutral": 52,
-      "relevant": 176,
-      "scored": 369,
-      "total": 369
+      "index": -14,
+      "positive": 58,
+      "negative": 77,
+      "neutral": 53,
+      "relevant": 188,
+      "scored": 402,
+      "total": 402
     },
     "Economy": {
-      "index": -54,
-      "positive": 17,
-      "negative": 57,
+      "index": -42,
+      "positive": 24,
+      "negative": 59,
       "neutral": 41,
-      "relevant": 115,
-      "scored": 155,
-      "total": 155
+      "relevant": 124,
+      "scored": 167,
+      "total": 167
     },
     "Policy": {
       "index": -100,
       "positive": 0,
       "negative": 4,
-      "neutral": 60,
-      "relevant": 64,
-      "scored": 131,
-      "total": 131
+      "neutral": 66,
+      "relevant": 70,
+      "scored": 139,
+      "total": 139
     }
   },
   "items": [
+    {
+      "title": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3lBX3h0T2t4Q3BfT1Y3OVRpN0RJOFlrZ0t3eHBTcFp6OUlWVDRBeXVYV1kxajYtQlVPbzI2ZEN6ODR3OVRYTFhsUHMyQWxDWjdMbzVnNTBraTVJMFE0d2FrVkZkSEE0cXdWcmdFVW9LUERPS3cxcGM0emdVcFpqdkxiVmpzZ1BCVTZNY0lNU0JxeGpvSDBaeFVFNVZMLUs2QkJMMUdXcjdzVWdUT0hhejkyUW56NmIyMFhkRTdueWU?oc=5",
+      "source": "Investing.com",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T20:19:01-05:00",
+      "summary": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates Investing.com",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Our Best Energy Ideas for 2027",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91TnJSaU5HOUFlREFyMXo0Z2s0NkFZZWpHMVAyb0JBNFpnYlV6QUhzOFZHaEMtQVR1Tzh4MFV3MjFfV1Zlend2ekttZGl4TmxuVlUwSlE4WTVlRkVnSXNzdklTVjc0c21UVkk4Z3hhbkcxSzhjdzNVdXlBZDE?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-24T19:58:05-05:00",
+      "summary": "Our Best Energy Ideas for 2027 Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T19:42:55-05:00",
+      "summary": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes Reuters",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T19:41:20-05:00",
+      "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters Trump says he'll sign sweeping AI chips export bill: Report Yahoo Finance Trump to sign China AI chip crackdown bill Honolulu Star-Advertiser Trump Says He Will Sign Bill to Restrict ",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUJFWDh0Q2JaVHl5VDRqWjZadjJvQnNXMXgyY0R1N29RWDJYY1dyeVVneXF2S3h6ZWlqaUhIY3JpQ3FZbFUxV2tqVEtoVFpGQndTQ3I0enRTRnJ3R3p3M3lxM2FNTktiYlVSX25XWUlWOFdjbFhLc01nRkYxLTNVX0p2QWhnNkNBakRpWklpcm9kV0Q4SmFENUdnTWZHcWhRd1dieGc0eXpYMVJwckJfUDJuX19GNV9tQmRnSW96UQ?oc=5",
+      "source": "The Motley Fool",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T19:30:00-05:00",
+      "summary": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates The Motley Fool",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2E2eE9CUGJ1aDdqV3VMeFc3WU9TaFlnRU9SZ1IzRThlT3MtZ3ZmbmRPcDhfNy1kTHh6WGRlUi1uWGxqRFB3bDhQS2lPMTRGX29ubHFDaXlmbjlVV2EzM2huM2VnOVNQSE03ZF9tMjdxdTl5Z20xbXNFNEp2MkRoanhRX3N0Y1JpWFhfdG02YzFMaEpzM0M0YWI0amhBLVplVnhmY2pQRWR0dVdLbXlaaG5ZMFZKUnZuSVI3bEViVTRPSnA0SzNtQXFDVENxdw?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T19:19:07-05:00",
+      "summary": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving Reuters Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint WSJ College Couple Died Feet from Dorm Due to Hidden Defect in Vehicle That Manufacturer Allegedly Knew Abou",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T19:12:00-05:00",
+      "summary": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes Bloomberg.com",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV2hIdzliNS15czNyRjBMWHRtbkhzVzhVWGdIUjBORlo5UnV2dmNOdUI3UkQydVZUTmIxYmhqdjd1ZHVOT2dYNDRiX1lQcldBdWwzczMyRU9qZV9uS0JhNEMwdkxNUlhQRVZaaVBjZk9ZcVpqOHJCeFpLYVFUWGI4ZEVjQkZDQQ?oc=5",
+      "source": "Idaho Statesman",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T18:55:05-05:00",
+      "summary": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes Idaho Statesman",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Tokyo Inflation Puts Japan's Next Rate Move In Focus",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHZHS1B4OFlabi1jN0ZYTVVOajg0MFlYbzBsdmhQQ0VUbFFMZmZuc0RSaWlkY3N4WkNfV3JYNi1CM0U5RS1KTXFRNzJwRDEyTjFURVd1N1B0WDBUb0FGcGduOXJHQlZVRFNWcHF2Z0hNWndMTUpiQ2pueUtvcW1xd2ladzZvY2M?oc=5",
+      "source": "Finimize",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T18:42:08-05:00",
+      "summary": "Tokyo Inflation Puts Japan's Next Rate Move In Focus Finimize",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUMMER WATER SUBSIDES END",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQmpFbXpUN3IwcTJvc3ZMR0NkZmRZOVpVUEhFSjhRS1p0YnpHcHlCWVdScVByMzFfeEE1M1VRWjZkUlQtd2xjSnFXdWVxRXphOGlWMkY2amI5Q3FpN0lUal9aZDZBX2J3dFp0Z00zTkE4QTNhR2hVTENxa0NoM0YxTGZ5Q3FvNWIyWk1QR3FHUlFhZjdUalZPVkZjMmxndEhESVBUUWs1YVdpdkZvY1JQVlhoUC15RExqYlgydy1DZVRvbUZTOUNPZFYwZGVyZlJKV21QU1B1ODFXS05zWmNFZWFjNXN3ZlhoQ2VNQ29aUWVBejdNTjVUU2JfaWY0SjI5d25NZTZ6d3VBU1VaMFZNUTY0cDk0aXZaR2c?oc=5",
+      "source": "TradingView",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T18:37:00-05:00",
+      "summary": "JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUMMER WATER SUBSIDES END TradingView",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Delta plane goes off taxiway at MSP amid snowy conditions, no injuries reported",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm5JTXpvcERkT1pVbXJDRXZ6NHRidEZjY3gyNWMyc3lhMzFNRE5KczMzLXoyS21YQjgzYmtaUzVjWW1TbVFmcngtdno1UHM0T0VBWDJBZUs3NzVnWDhCOUZKNFlLZk9qWjhVSUlYOG82TGttbnk2anR5NkJPQjJ1SEtieUdoTE5tTVVnUDJ4NnptUzdaZkVWSg?oc=5",
+      "source": "5 EYEWITNESS NEWS",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T18:35:25-05:00",
+      "summary": "Delta plane goes off taxiway at MSP amid snowy conditions, no injuries reported 5 EYEWITNESS NEWS Delta airplane slides off taxiway at MSP Airport amid snowy conditions FOX 9 Minneapolis-St. Paul Delta plane slides off runway in snowy Minneapolis-St Paul Fox News Delta plane slid",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Tokyo's inflation up from 2.8% to 3.1% in December",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFBGeGcya2hiSDhnUENWc1p1OW5fMzFEYzlZbHJ2QkU0eDU2bnJZLUF4OG80ZUU1R29lVmZObW5na2VFOVE2VHJ1WlNjdzVuQTBwS0hjNHdqeUwxSnFORGpoUzYzTmtPMjZGSWdDb2h4M21kLWZQODByMWNDNGZLcXl4N2lwLXJXZUFaanl6QnNhajA5VEpyNQ?oc=5",
+      "source": "Breakingthenews.net",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T18:35:00-05:00",
+      "summary": "Tokyo's inflation up from 2.8% to 3.1% in December Breakingthenews.net",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Submit the following information to be added to Surety Bond mailing list.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpa2N6THdoQjBZLVVWNFp5bU9MRmk1MHB0VnRkSVNYQW5YX2Zxak5DYzVzRXU1d2pFNmN2aVhVM1paV1l5dmNxQmV4MHh1eFZfd1RoYm9STS0xOXB3ZERzUEd0R0NpMm9Y?oc=5",
+      "source": "Treasury's Bureau of the Fiscal Service (.gov)",
+      "feed": "US Treasury",
+      "category": "Policy",
+      "published": "2026-12-24T18:27:25-05:00",
+      "summary": "Submit the following information to be added to Surety Bond mailing list. Treasury's Bureau of the Fiscal Service (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Yes there was inflation in 2026 ... but there were also Smiskis",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnNycmJORlNyTVNGdlV6RDhsU2JwY1JsN1lEVlEwM0gzVmhWNnk3THNzYnNMTjR2dGxaNkFNOXNrZGlKeTU4WU1lcmktRnNvV1RQdVNVZjN4RWVmakIyUnROQnV4YUNpTlFEYWJtU3NEWmR2dmxIQzVvTWhDM3RNdW5hUXM5ejZWV0lnUnhOT3dIUEpuRDR0VnNhY0I1N2lkT051eGt1cw?oc=5",
+      "source": "Marketplace.org",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T18:25:00-05:00",
+      "summary": "Yes there was inflation in 2026 ... but there were also Smiskis Marketplace.org",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "MHP SE 2026 Q3 - Results - Earnings Call Presentation",
+      "url": "https://seekingalpha.com/article/4980265-mhp-se-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-24T18:03:34-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "GENDA Inc. 2027 Q3 - Results - Earnings Call Presentation",
+      "url": "https://seekingalpha.com/article/4980264-genda-inc-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-24T18:03:01-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "ASKUL Corporation 2027 Q2 - Results - Earnings Call Presentation",
+      "url": "https://seekingalpha.com/article/4980263-askul-corporation-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-24T18:01:22-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Worthington Enterprises, Inc. 2027 Q2 - Results - Earnings Call Presentation",
+      "url": "https://seekingalpha.com/article/4980262-worthington-enterprises-inc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-24T18:00:54-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Series LNS15026645 - BLS Data",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LRE5MQnJFY3p1RTV0dUt6a3V4TjRHYXItc1BZelZhcHVnMmpxSVN1a0dJNlhrUmpZYUpNU29RY2VkQnNqYWRBX2tYai1KeklNZnhJVlh3?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2026-12-24T17:36:24-05:00",
+      "summary": "Series LNS15026645 - BLS Data Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Inflation hits the humble Christmas tamale. But lines remain long despite higher prices",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUUFNMVNmNzdmaWpvWnQ4YWdJTW9Vbjc4TThseFVfV01pc195azVGcDRjbFdQTHhQQkdHSEJaQ1NKZTBrR2NXZWNEaFFwaU93UXp4Sk5PZjh2VmpvdmdJTzZxUnRpQUFWVzRpZzV0RFZycUdQQjdOVkNLNWl0SmdDSmVWaHFaRmJEUldhTldWRml4VDBpNWt4YnVrVDdQTHlvclZrRjQ2RURoR1lqMFAzVmItZzBEcGtvSUk0YW1OWXZfV3VrZEhpdVk1X1NXZTQ?oc=5",
+      "source": "Los Angeles Times",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T17:28:03-05:00",
+      "summary": "Inflation hits the humble Christmas tamale. But lines remain long despite higher prices Los Angeles Times",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTduN2gwVlpFLWo5R1lpdGo2RC1JSkVOUzdBWk44N2NNcnhFMDJ2WWpLVTdVdWQzTFZEb1hFcUFiVFM0bm9rb3lkNXEtRnp2NDNKd2FIRVU1NDVVN2I3dXBGZG52OUMtWTZNVmpHSjNoUHg5dms5cThOVDFuVGJSRE1Ib3RPUkd3YVFPQ3dUNGZpQlpRQTJJU01VckdVSjBIdExuR2FaaDnSAa4BQVVfeXFMTVMtYm9YblVYMEhBZHZnLXlJSHpHUHcwSzJobHdOQ3RPczBsQTg3bFN5UFBqYVlMTU9ja1pVNzcyMTlQTmNQZzJCZWRJeDlyeUNJRU1rUjhXaTFlaGFtOE9DamVZbXI1RWhRcEZVUG1KWGdiZmFuQkVrbW1GSXlyWHBuTGFMX2tqbVNWMzl4czh4VENVRUxfcmVpSWwtNGRzZ2o1bVd0XzVSaExRVkFR?oc=5",
+      "source": "Al Jazeera",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T17:10:45-05:00",
+      "summary": "What’s behind the $1 trillion US holiday shopping spree? Al Jazeera This Christmas, Americans are spending like Santa but feeling like Scrooge The Guardian Holiday spending projected to top $1 trillion as Christmas shoppers wrap up purchases KOMO Jolly Holiday Spending Could Boos",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Trump set to impose export controls on AI chips to China",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "feed": "Financial Times",
+      "category": "Markets",
+      "published": "2026-12-24T17:09:34-05:00",
+      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "SoundHound Bought Growth, But Shareholders Got The Bill",
+      "url": "https://seekingalpha.com/article/4980257-soundhound-bought-growth-but-shareholders-got-the-bill?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2026-12-24T16:58:28-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-24T16:39:47-05:00",
+      "summary": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
     {
       "title": "Fed gets another warning as inflation reaches a 3-year high",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU1ERGdjWk91SWRTOVE2RVJwLTVvek91ZmN3VS1ZMUN4OEhEaHpPcjdtbElMNktYak1JRUVPbm5ncTRhR0VtWm82RHo3UGZ4NkpVYm5aWUhfSVhZSm81U2xqRUxneVBLSHdjdE51R3RGaGZZb2ZJYVNFbzYtcnRoaA?oc=5",
@@ -167,6 +527,21 @@
       }
     },
     {
+      "title": "Stock Market News, Dec. 24, 2026: Dow ends up 430 points, S&P 500 and Nasdaq finish higher as ‘Santa Claus rally’ period begins; China trade-truce extension lifts sentiment",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1NVaFE0eVNmYXJGTFFGMXdxTGRrMTlyTnhZSE90a0RxWVpWcHdBZEFnODlOQ0lfWjR4dzljbHFnY010Tk1kbTh6M2Nwak01YnlSaTFyNjNYVXQ1ek9jLVI5aFlreExMM2lPeDFwSVl5ajQ4NDQzZVg0QWtHWkwxbzcyRFd4RTdBRnMxTHFqUkRhelBEUXVjMlNMZVFHdXhObDhjUlhfM1laYWRqcklLNERHZWtlNW84amlz?oc=5",
+      "source": "MarketWatch",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T15:48:00-05:00",
+      "summary": "Stock Market News, Dec. 24, 2026: Dow ends up 430 points, S&P 500 and Nasdaq finish higher as ‘Santa Claus rally’ period begins; China trade-truce extension lifts sentiment MarketWatch Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end CNB",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "CrowdStrike Stock: Priced For Perfection And Positioned For It",
       "url": "https://seekingalpha.com/article/4980254-crowdstrike-stock-priced-for-perfection-and-positioned-for-it?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -222,6 +597,51 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Mexican tomato prices surge 58.20% as inflation accelerates",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWdDYzRXS2V5ZG9ydmhDVmJkUGdxbm9JRWNSdlp5bk5xYm1SS05BdFNkUHEtT3Y2eU9UWEozcXFTOE8tR2tTZEFsd3kxMUs4QmtSOHVzYmZrX0NxczNHb3VQcEFkS2E1Y2hCcHFWQUE1N2hYOTlNa09ETnl1S1lpajdoUzhoeV9qXzVuWU1mZThuVmFZUEk0WlkxUlpCZTVOQVRSQk1FWGMzSWtOb1NhMER4ajJNRzQ?oc=5",
+      "source": "FreshPlaza",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T15:26:15-05:00",
+      "summary": "Mexican tomato prices surge 58.20% as inflation accelerates FreshPlaza",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Christmas Eve storm causes road closures across Connecticut",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVlaZFVhT05vOGxnemJjdXhXaEhSeUVnUVFKT2w3bmtpeTZENkR5TG1nbmJVaV95Z2t4VjZoSHRYMnQ2UnNLSm5ITFFxSUZDNnpQdzFjY21nQVEtS2xrWHh1RGViQXotRTE4SXlNVEF5cEVqdDVPc3RkVzNoMUUwY0h5OG9FTWhZUW5xajJmUUZLM19IV3RKSw?oc=5",
+      "source": "CT Insider",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T15:25:59-05:00",
+      "summary": "Christmas Eve storm causes road closures across Connecticut CT Insider Norwich hotel evacuated due to flooding NBC Connecticut Mandatory evacuation in effect for areas along the Yantic River in Norwich due to flooding WFSB Connecticut residents lose power as Christmas Eve storm p",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "A Retired Couple, Both 66, Can Turn $1 Million Into About $50,000 a Year for 30 Years, With a Raise Every Time Prices Rise, From Treasury Bonds Now Paying Close to 3% Above Inflation. The 4% Rule Star",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOWGQ0SWo0MkkxUW5xcndDUVlGemloUmpxS1l3RzN5OVU0dGRacWQyOG1IbHVpbHU3a096eTNDRTVrOVFneE5rNDNmVklkTTRHam0xS2pEdzVuV1dZcTVneUFtbDZlQkpkR3NzcGxNbDVEN0U4dGdjNFNrMVQtelF2OVNMeGFyUDJvMm5vWGlMZWtsd0tDTXFiZzhoVGVsUEp2R1hqdWNCWEpYcGdmMjR4TFp4VE8zZHp2dkNwdmtRQlNnRndFdHM2UXVvUWUyMk1qTlpQX25tc1J0RGdMWGZ4NHE0b0tJVWlBZzVyOTBSdklHSncwbkRiNjJ4QjFjb2ttc2w1djRNMnJyR3dsYmxwV0poRnZHcVZ2MV81X2FodUVSdTR5UWRoblBQeHNKVlVNLVRJRUVmVm95RHh6Y0diTDlSX3JORjZBMFp4bWd1eFgtLTNVbk00?oc=5",
+      "source": "24/7 Wall St.",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2026-12-24T15:17:00-05:00",
+      "summary": "A Retired Couple, Both 66, Can Turn $1 Million Into About $50,000 a Year for 30 Years, With a Raise Every Time Prices Rise, From Treasury Bonds Now Paying Close to 3% Above Inflation. The 4% Rule Starts Them at $40,000 24/7 Wall St.",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
         "relevant": false,
         "v": 2
       }
@@ -297,6 +717,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Rare-Earth Stocks Rebound on Trump’s Pledge to Sign Chip Export Bill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUlFsbW9aTmttaUY4dTR4X0JHbFV3N24zSDlicUN5enNBMTNfdW5CYWRFOXV2UFZUd3hmWHRnSDVOZWM0MjZJYkR6R2FncGJiNDFSRWNOWWNVRzhyOGhGWFZsOG43Z2c3Q3RBM1BkdzFaR2ROcHVGSFhZTkllZUlDTjRoYlVXWWJpZ2c?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-24T14:52:00-05:00",
+      "summary": "Rare-Earth Stocks Rebound on Trump’s Pledge to Sign Chip Export Bill Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
         "relevant": true,
         "v": 2
       }
@@ -388,6 +823,21 @@
         "label": "negative",
         "score": -0.3,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGhncU40RWtxUHV2RzNCOC0zdFd4VHBuengtUFNYMi12MnhNM3BuZkl1RF83eTZLMEN3UUxVUHNrTzA4RlhTXzhOVXREWHpoc0pSMkZyQ21MTERWNUhZQzhLYkNPeV8waTV2NlBZdFRRaWxfajBKUTRFUWpuYXYwQUxoRmNOaXpJdFc3MFB0YXIzSXJNOXNWdXcwT0VJTVVhbmJjODgydDdYeDhKU1lidFljV3hoTFBNNFJhOFpsWnRyYlhvTVdQVk0wZGM?oc=5",
+      "source": "PBS",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T14:21:07-05:00",
+      "summary": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns PBS Meta ordered to halt sales of smart glasses in the Netherlands Reuters Dutch court bans sale of Meta smart glasses over personal privacy concerns The Guardian Meta to Appeal Dutc",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": false,
         "v": 2
       }
     },
@@ -538,6 +988,21 @@
         "label": "positive",
         "score": 0.4,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T13:42:25-05:00",
+      "summary": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs Reuters Trump Targets Kroger as He Moves Against White-Collar Job Offshoring Newsweek Trump orders review of offshoring of American jobs through GCCs The Hindu Trump Takes Aim at Kroger Over 3,000 Job Cuts a",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": true,
         "v": 2
       }
     },
@@ -887,6 +1352,21 @@
       }
     },
     {
+      "title": "Why SpaceX Is the Most Important Company for Industrials in 2027",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRjFBOUpGbTFzbjVONEhUQ1dwcjFwTWxHTDg4ZHZaOG8zVVZFR2NPMzFEcnU0bDdrbzRvMjZQMVdTNHJPUmdac2NLbFd6QWxOWFk5WXZlY1RucmVOeVU0WTI1NDR6NVZXLVlTUXJwSkRjMlNQRndrbm5pZ2VVamdYWTdacHJrTHJMd3hxOVNYSXI?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-24T12:52:00-05:00",
+      "summary": "Why SpaceX Is the Most Important Company for Industrials in 2027 Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Goosehead Insurance: AI Risks Remain An Overhang",
       "url": "https://seekingalpha.com/article/4980233-goosehead-insurance-ai-risks-remain-an-overhang?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -912,6 +1392,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.6,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Rocket Lab: Bail Out Before Impact (NASDAQ:RKLB)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GcWprM28tUDNLeG41Y0JFV3JlcUk3SzJnUEpqYUhXUmo0TTRDNlREWEktb1YwZnpjaXVIT1p5WnpWaGEwTUNJckdJaWFSOVB6UkJiakFMLXR3WnYwNmdQOWd2TFppMkl2Q0ZUWW16Z0xFWWVoU016alFuOEhnOEE?oc=5",
+      "source": "Seeking Alpha",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T12:36:17-05:00",
+      "summary": "Rocket Lab: Bail Out Before Impact (NASDAQ:RKLB) Seeking Alpha Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to Happen for the Two to Meet. Yahoo Finance As Its Iridium Deal Closes, Here’s How You Should Play Rocket Lab Stock Now",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
         "relevant": false,
         "v": 2
       }
@@ -977,6 +1472,21 @@
       }
     },
     {
+      "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0tYanJMaGdoNi1ReTlhZkgyaFY0Ti1DYi0xaktRUnVkWmlxMmdzcHk3aEU3SE9VUEgwbHJ1ck1DM3dFdEFuTXZxcUJwenZ5QnhrOTVZSllvaThUM0hNSlVXYXFmZ3lHakRrRjcxd0VXYU5oLXFFLUNwMHhucVZKbWpWSXZER1dBUEhCaHYxNUhUbHpqMnZFZGg3bFdpZVFyNUhTa1BmQUEtT0Y2VlRrcEh3?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-24T12:24:10-05:00",
+      "summary": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion Bloomberg.com",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "MeiraGTx: Paying For A Platform Call Option As Core Gene Therapies Face Hurdles",
       "url": "https://seekingalpha.com/article/4980229-meiragtx-paying-for-a-platform-call-option-as-core-gene-therapies-face-hurdles?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -1017,6 +1527,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T12:12:09-05:00",
+      "summary": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply Yahoo Finance EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say Reuters U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With Ch",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
         "relevant": true,
         "v": 2
       }
@@ -1273,6 +1798,21 @@
         "label": "neutral",
         "score": 0.2,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Why Meta’s Smart Glasses Sales Ban Is a Warning Shot for the Stock",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OUm0wcWtHbmxRNTl0QVRlSWY3VXB0Qmx5emRJbm1qanlfMU42Z1NhZFBwSUc2ZThrUlNBSFRjbGkzNE9DNV9UX2pEcnJoVXFXb3NuTlJHMDBTRFEwV3hydDl6NllXbFd0ZFp4OGhuVXVLMXlqVmRESThB?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-24T11:35:00-05:00",
+      "summary": "Why Meta’s Smart Glasses Sales Ban Is a Warning Shot for the Stock Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1602,6 +2142,21 @@
       "sentiment": {
         "label": "positive",
         "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1hBNi1ka2xhQkMyY1NIYUpWR0ZxUHB3Y0w1U1p3ZzBsRXE3R0pELXVRRDYzUDJZZUlpNjVUZTZsMGxubUpETVRsVk9XSkpOaTcyd0lqWEhGdlRKM2VVaTE3US02VXoxZWtqZDdnYTRSQVk1ZmJnT2pESVk2Qk0ya0gxS0VEa0N5ZGVmNG5JOVEyZTJNLUpGQTM0OUpGbXpJbGlmTUtRXzZMUFNKS2NEamIzbXlGMHJLVWZuSUUwVW53MEN6UE80RkxjdHdrUQ?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-24T10:47:16-05:00",
+      "summary": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors Yahoo Finance Texas man: I bought my own self-driving Cybercab Mashable A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers WSJ Tesla delivers its first Cybercab to a private customer Tech",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
         "relevant": false,
         "v": 2
       }
@@ -2687,6 +3242,21 @@
       }
     },
     {
+      "title": "Here’s What’s Next for China’s US Ties, AI Ambitions and More in 2027",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmRUZkJQX3hWTVM0MXFuVXpPbGtDZDNNVjJCQW1ZZnZtSmVLZHRVY2JGb0NISUIyVExTMW0tVGRPaXJMWVYzLVh4T2JPTnhjMy1haGw4RVFNSHdUbHhoOFM1Q3dDb3FmaFBEMHRiakhoWnFlUEt4dWxMZUg3NTJlRW5kZGtncUFZQTVVa3JpRG1uN3hOaG1LYjZucS1BNXVaYmZzXzd3cmVNMWlxZmJlS2xDSGRKZw?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-24T00:16:49-05:00",
+      "summary": "Here’s What’s Next for China’s US Ties, AI Ambitions and More in 2027 Bloomberg.com",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
       "source": "Reuters",
@@ -2878,6 +3448,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Man accused of punching Albuquerque McDonald's employee unconscious",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNanJLV1Ywc1F4cDhTMjd0NklDeTFwS0toS1lkdUstYW9waWRXZTgyZGFVYlpMd2x2VHBHbEJ3cWRoeElTQU5paW4zYkYzbi1oQzZCa0NCQ0Y2SG1uTE5Hd1JHOElrc21IV0VmMUxfQmJlNlZHWFZ1eDFNQzR0QjRaSkhsZ2JpdnlNb2VBWEx5dm5McmF1?oc=5",
+      "source": "KOAT",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-23T21:11:00-05:00",
+      "summary": "Man accused of punching Albuquerque McDonald's employee unconscious KOAT Employee attacked, Store closure, Slowly warming, Rules revision, State acquisition KRQE Man charged in connection to assault at Albuquerque McDonald’s will not stay in jail KRQE Albuquerque man accused of a",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
         "v": 2
       }
     },
@@ -3347,6 +3932,21 @@
       }
     },
     {
+      "title": "5 Wealth Management Predictions for 2027 From Dynasty’s Shirl Penney",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUNDaEdkVXBXRjJabDJSdmFMd3VBUGZkZ3BjTzhaZGxTUnBHTWR0dVc0RHdoTFBzT29KNUU4eWdFYUxuNjc4eXQwcGNtZEtyaGktdlV2VWhQN2hDc0dGNjZwVm5PWDlqOG9XNFg5NUc1bjBRNWF3MkV2blpfV0k2bUtlQlR1ekVhcEx5UXJnNnhaLUhZTTlzdkVnMV9jdk5zLXNCYVE4bXI?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-23T15:27:00-05:00",
+      "summary": "5 Wealth Management Predictions for 2027 From Dynasty’s Shirl Penney Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
       "source": "Reuters",
@@ -3474,6 +4074,21 @@
       "category": "Markets",
       "published": "2026-12-23T14:36:00-05:00",
       "summary": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "SpaceX just delivered a Christmas surprise to 9 million kids",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa3lCUjczdjFlSk4yOWl1bHlTckFyOFk3SWpMSDBhVXJSSUR4aUVJMUZNTEZmYWR5MEJlMFB0U2dNU1RRZHJGTmllRElQWkRFdDM0aGlVQml4TURkRFhiaXhkRXR1bmlkMmx1Wlh0S1k1Mm11bTEwLW5tRzI5TmJjRkN3?oc=5",
+      "source": "TheStreet",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-23T14:33:00-05:00",
+      "summary": "SpaceX just delivered a Christmas surprise to 9 million kids TheStreet Opinion | Musk Sets an Example for the Buffetts WSJ Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts The New York Times SpaceX stock donations sparked 2.3 million Trump Account sign-ups. Th",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
@@ -4097,6 +4712,21 @@
       }
     },
     {
+      "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-23T09:55:10-05:00",
+      "summary": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds Yahoo Finance Core inflation accelerated to a three-year high, Fed’s preferred measure shows CNBC Price Increases Kept Pressure on U.S. Consumers in November The New York Times Fed's favored inflation me",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
       "source": "AP News",
@@ -4442,6 +5072,21 @@
       }
     },
     {
+      "title": "Apollo Nears Deal to Become Chelsea FC’s Main Lender",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbnU4VUNkRWRIX1o4VTI2cDdEOTh4WTVDUURmZVhRNjJ2MWNHbVp1SnVHZGlBRDFPeHVBV3BMd2lVNWxBWGtfQ0ZSSGE1WGNnVi1hSUYwd1IzQkxfZERzVGgyTm1ISDE4YWNQRlMwby1IWW9nTmJhbWZpTEhnR2otbGR3ZEI0WVBoMHJIbVdyZUlCUEJjYWlZZ0RhR2xFQ2h3QUxCd1FB?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-23T07:01:25-05:00",
+      "summary": "Apollo Nears Deal to Become Chelsea FC’s Main Lender Bloomberg.com",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSS1iYlpiVWhFVGpUMVFnaGh6dUhidXR0VWdjTDJMLURaOFptUjZmR3VvWkdIZ0oyMlZibXBnOTluWFl6X2lESmJvelZERmx3UnZsdjJRS3dWQWZTSGdnTUhhQUdvMnpEVzFSajdlQk03RHNiTHhRdFN6TFJTcUo1LVloWjU0UlB6TnBHdXlEQ3lZSjNhaVZWUEhnWTBiM3JVcmlpXzI5VTByUkE0WFE5bkRZR2NTcUVTS1E?oc=5",
       "source": "Bloomberg.com",
@@ -4562,6 +5207,21 @@
       }
     },
     {
+      "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFV6MVZzYXRtY0hjSmlKMkRxQXVmbnoxTmRNSnF6MjlEeEFESTM3ZXpmNHd6YmpkdWQzdEktMGlwWDVpSmhubGs5cDlyRkhCN3NnU0VLSmhScUEtUUNMRjBOWk1pcXUxYnpQeW4zbU5oSURfc3lnc2VOZldTWU01QkUwdHZRaXJpQzMxcDVJTGlxdW1fSFB0U2xjSmdvdzk3T2VORmN5YnlNTEZnQkRubmlMOTZWWTNpeFJJ?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-23T05:40:51-05:00",
+      "summary": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape Bloomberg.com",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.8,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
       "source": "Reuters",
@@ -4622,6 +5282,36 @@
       }
     },
     {
+      "title": "One 9-hour window is the absolute worst time to drive for Christmas this week",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWGZRQVFGZXQ1QjhOd3YwZFBkWGE5azg5Umt5Q0xKRkNueFhGOU5oVUc3SExQQmRPdlg5SE5aSFRGUEplYlQ5LXBvdTlSd0QybjB3TkhtTGpWNHNpcUZQLUFHejFYTER3N2VVU1lqcGZ1SjJLVzhkZllvX2lPay1JeHA0X1NkbmE0dGc0cUdGNVNOUHJjbnJHYnZVaXBvUHQtby1KS1Zqa3B3bVJWeWJXV0VxRzlQV1E0UlE?oc=5",
+      "source": "New York Post",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-23T04:28:00-05:00",
+      "summary": "One 9-hour window is the absolute worst time to drive for Christmas this week New York Post Christmas Eve travel disrupted as storms delay thousands of flights NewsNation Christmas Airport Crowds Hit 7-Year High as Storms Cause Flight Delays Newsweek Americans keep traveling desp",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-23T04:17:40-05:00",
+      "summary": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "KB Home’s Weak Outlook Signals More Pain Ahead for Home-Builder Stocks",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZOTVMVlRkeWtweENXNGdrVF9PUzNsb0g3TzJsWVFPWVY4cUFsNFQ2V0o0UGFqdWVVLUxHdV9fWGF0aDY0VC1IeXY3NHE4SEVPcVhnZnh0UjZpVEFUMDdESXBSVlBweFlaT2RaeHZrRGhqNEo2a2EtSTBR?oc=5",
       "source": "Barron's",
@@ -4633,6 +5323,21 @@
         "label": "negative",
         "score": -0.6,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Watch Hiroshima and Nagasaki: The Radiation Secret",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWFDZlVDSFY2NEdSUkVPVTZxMkV1WHhmekFHQ3dtbDNoQ3FBRElZV3VTRTQyc3kxYURnRkl6c2Z3d1hld0ZxbEFjdS1aTm9naXN2Ny01Tm1QQjR1ZkRCaW1HMk11VXBrdG4tVkVoY2RoOTZxMTZLR1dWWm9RREk3WFJ4NW5mMnYxbm1TallCUEliX0hkQ1VMUGZyTlpnV2c?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-23T04:02:56-05:00",
+      "summary": "Watch Hiroshima and Nagasaki: The Radiation Secret Bloomberg.com",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -9227,6 +9932,21 @@
       }
     },
     {
+      "title": "Seattle-Bellevue-Everett, WA Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpSjRhUl9OWF9femVlMDd2WXNUaEdqTTBSb0tkNTNFdG03b3JHS0g4NDRsbkF2VjJISWNNS3J1WXoxUlVrSW5NMmlEZTlpdjRMWThBdzdzUTA?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-16T03:06:50-05:00",
+      "summary": "Seattle-Bellevue-Everett, WA Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Fort Worth-Arlington, TX Economy at a Glance",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hLVE5ZnRqNF94QlhaZl83am54MHc4TzNSc0dhaXh0SmExRmtYWk1peHh0Ri1mZ19lWlVQVUNBeGRqSEo0SG1od0h1QlFFcElPTl94R0hSckp5QUU?oc=5",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -9264,6 +9984,21 @@
       "category": "Policy",
       "published": "2016-12-16T01:26:48-05:00",
       "summary": "Fargo, ND-MN Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Lake Charles, LA Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03NkNMVWpWVTdHQTdzUVd1RjFKUDlSUVhHRTk3UnhkOC16SjQzS2FKXzJ6Nnk2ZjJLVEdtM0tCQmJ2T2Q4UkhrclJyOUpwY29tT1g5M2s3cXNGaS1QSGFZ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-16T01:26:40-05:00",
+      "summary": "Lake Charles, LA Economy at a Glance Bureau of Labor Statistics (.gov)",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
@@ -9347,6 +10082,51 @@
       }
     },
     {
+      "title": "Longview, TX Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBraUEwWUlRNE9idk1neGc1bVNjQlpSTTdEaVA2bmhjeDF6Rm55Z0haOXN0UFdvbTZUQ0ZSVlBUcVBUM1VUbjhZeVJ3LXQ2NXZKS202LWlXUXFDaW8?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-15T22:58:30-05:00",
+      "summary": "Longview, TX Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Houston-Sugar Land-Baytown, TX Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JckNUV3ZISU94bUNWOGFROHBNdU8wSGpFRDY2VjVURXFQd1p1ZVZKTEJGTm9RaFI0WHJJbTluaW5xa0xmdnFLUXo5RE03c2IzZi1GWE4yazZWQQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-14T18:53:02-05:00",
+      "summary": "Houston-Sugar Land-Baytown, TX Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Michigan Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11QmItWXE0d0s5aENhZHVfMUR1OEFIcElaT0F0eEMtX2JBSElraExwczNMcURwVmxreWxtaTA2WG5wcFc1UndzSzJ3?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-14T01:16:59-05:00",
+      "summary": "Michigan Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Table 3. Employees on nonfarm payrolls by state and selected industry sector, seasonally adjusted",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XeE1oQWY5ZlBZcnFqWGkyMzlqbjNiSG9lUi1RMU4tQjZSTHNieXpMM0NHeU8wQlV0dkdaX0hGMERySVdQRGRxbUNQQ3JFaGk2OUJaYlFPa1c?oc=5",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -9354,6 +10134,21 @@
       "category": "Policy",
       "published": "2016-12-14T00:14:17-05:00",
       "summary": "Table 3. Employees on nonfarm payrolls by state and selected industry sector, seasonally adjusted Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Louisiana Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtZFh4eEJKY1V3RkVYSlNjZDNWVEFhRVBqMm1rZkJiZmNIVXRkOUc0b2N2dDlYQWR1MjYxZkZMVjl5ZFdKSkEwYkZB?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-13T21:27:59-05:00",
+      "summary": "Louisiana Economy at a Glance Bureau of Labor Statistics (.gov)",
       "sentiment": {
         "label": "neutral",
         "score": 0.0,
