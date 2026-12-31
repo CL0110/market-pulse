@@ -1,6 +1,53 @@
 {
-  "last_updated_et": "2026-12-30 21:08 EST",
+  "last_updated_et": "2026-12-31 15:20 EST",
   "days": [
+    {
+      "date": "2026-12-31",
+      "count": 561,
+      "by_category": {
+        "Economy": 155,
+        "Markets": 311,
+        "Policy": 95
+      },
+      "mood": {
+        "overall": {
+          "index": -51,
+          "positive": 47,
+          "negative": 145,
+          "neutral": 144,
+          "relevant": 336,
+          "scored": 561,
+          "total": 561
+        },
+        "Markets": {
+          "index": -47,
+          "positive": 30,
+          "negative": 83,
+          "neutral": 42,
+          "relevant": 155,
+          "scored": 311,
+          "total": 311
+        },
+        "Economy": {
+          "index": -59,
+          "positive": 16,
+          "negative": 62,
+          "neutral": 43,
+          "relevant": 121,
+          "scored": 155,
+          "total": 155
+        },
+        "Policy": {
+          "index": 100,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 59,
+          "relevant": 60,
+          "scored": 95,
+          "total": 95
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "count": 702,
