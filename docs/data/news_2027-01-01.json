@@ -1,51 +1,156 @@
 {
   "date": "2027-01-01",
-  "generated_et": "2027-01-01 15:37 EST",
-  "count": 578,
+  "generated_et": "2027-01-01 17:38 EST",
+  "count": 615,
   "by_category": {
-    "Markets": 313,
-    "Economy": 158,
-    "Policy": 107
+    "Economy": 163,
+    "Markets": 342,
+    "Policy": 110
   },
   "mood": {
     "overall": {
-      "index": -42,
-      "positive": 63,
-      "negative": 155,
-      "neutral": 149,
-      "relevant": 367,
-      "scored": 578,
-      "total": 578
+      "index": -41,
+      "positive": 69,
+      "negative": 164,
+      "neutral": 156,
+      "relevant": 389,
+      "scored": 615,
+      "total": 615
     },
     "Markets": {
-      "index": -35,
-      "positive": 43,
-      "negative": 89,
-      "neutral": 50,
-      "relevant": 182,
-      "scored": 313,
-      "total": 313
+      "index": -33,
+      "positive": 48,
+      "negative": 96,
+      "neutral": 52,
+      "relevant": 196,
+      "scored": 342,
+      "total": 342
     },
     "Economy": {
-      "index": -57,
-      "positive": 18,
-      "negative": 66,
-      "neutral": 38,
-      "relevant": 122,
-      "scored": 158,
-      "total": 158
+      "index": -56,
+      "positive": 19,
+      "negative": 68,
+      "neutral": 40,
+      "relevant": 127,
+      "scored": 163,
+      "total": 163
     },
     "Policy": {
       "index": 100,
       "positive": 2,
       "negative": 0,
-      "neutral": 61,
-      "relevant": 63,
-      "scored": 107,
-      "total": 107
+      "neutral": 64,
+      "relevant": 66,
+      "scored": 110,
+      "total": 110
     }
   },
   "items": [
+    {
+      "title": "South Carolina's economy enters 2027 with strong growth, but affordability concerns remain",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVU4VVJzbEY0eFByN2xLRHhGMl9hVjJsekRuaGpNcDlTN0xRRXZhTjRFeEFjeTdQUVJyX3QzQ3FRd2VHS0ZVNng4UWlHNW9mMEYwM1haQnp3c1dZQXJmS0NqYVkteGdJRVBCMGFOUE5sODg1VjRvalhfUWc4YmxtZU54QUc4dk5OMnFlYlVydDRYN2NWcTVScnhJUEZYM3JqclplQnhGSjNHYVl6Q1poTEl2UzJ2SThO?oc=5",
+      "source": "WLTX",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2027-01-01T17:16:00-05:00",
+      "summary": "South Carolina's economy enters 2027 with strong growth, but affordability concerns remain WLTX",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.1,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+      "source": "NPR Economy",
+      "feed": "NPR Economy",
+      "category": "Economy",
+      "published": "2027-01-01T16:52:35-05:00",
+      "summary": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
+      "url": "https://seekingalpha.com/article/4981455-motorola-solutions-up-49-percent-and-im-holding-not-buying?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2027-01-01T16:43:54-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "One city will try a new way to catch wages up to housing costs",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlU5NHpzLXBYb3lER1BFRUw5MXN1X2t1U1RrMnlveHdZQXcxWEI1X3FRYWlTUTJXXy1adG1BNTV3SkhGQUloREN1b3RnMEhYR1BGZ2E3QXZOdE43VnlnS1IyekZJYk1DaGloV3pNblBMbnR6R3lrQVJhcUpkS2c3RUdBT0dpMVo3cEZKZGhEMkQwR1RoLTJzT1FRSmdyMmRh?oc=5",
+      "source": "Business Insider",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2027-01-01T16:24:00-05:00",
+      "summary": "One city will try a new way to catch wages up to housing costs Business Insider",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Abivax: Too Much Is Priced In Here, Without Proving Standard-Of-Care Status",
+      "url": "https://seekingalpha.com/article/4981454-abivax-too-much-is-priced-in-here-without-proving-standard-of-care-status?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2027-01-01T16:17:18-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "category": "Markets",
+      "published": "2027-01-01T16:01:48-05:00",
+      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "H.B. Fuller Company Is Being Underestimated",
+      "url": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "feed": "Seeking Alpha",
+      "category": "Markets",
+      "published": "2027-01-01T15:57:59-05:00",
+      "summary": "",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
@@ -92,6 +197,21 @@
       }
     },
     {
+      "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
+      "source": "WSJ",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2027-01-01T15:08:00-05:00",
+      "summary": "Law Firms Feared an AI Bust. Instead They Got a Boom. WSJ AI And The Future Of The Small Law Firm Above the Law Why 2026 Was the Most Disruptive Year Ever in Legal Tech LawSites Law firms embrace AI-powered shared workspaces for client collaboration ETLegalWorld PR News | Tell Yo",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "WV Supreme Court sets 2027 judgment interest rate at 6.75%",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU095YTFWTGhEeTBsOEVnVzVQck1BLXVTTjhZU2R5UV9zMFpCdXp3RHQ1a3llYTF3cktGOWc4RUlXWFZsZk9hdjRaRGlQMWp1WXNReXlCRDhrOTZlVDJaQ3FuZmJ5V2JTd2hZaU9jbURRbTd3T0FRdmFacXNYSjJRalJ2RFlwVk5LWDVsX3l3?oc=5",
       "source": "WV News",
@@ -129,6 +249,21 @@
       "category": "Markets",
       "published": "2027-01-01T14:03:36-05:00",
       "summary": "",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGQ2dNUzNZSnI2VlZWREJkSEpTS0hvR204aGNfX0dET0Z0Uy1zMmhPcWNRTkt6QzlleGNOLUl3SG9yUjQxV2txUk13RQ?oc=5",
+      "source": "AFP.com",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2027-01-01T14:00:20-05:00",
+      "summary": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation AFP.com",
       "sentiment": {
         "label": "positive",
         "score": 0.5,
@@ -722,6 +857,21 @@
       }
     },
     {
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1RJTDRCY1N1ZE1KN2ZlenB5WExUVDFXMW1XWXJWS01aZkhwaTBDYTdyZndwY2RtM1FkSlJGUWtEMzd6NGpPSkc5cFVJQmpnRVFIbTJpVGpTNGFmeHRkenBLYnRVVkQ5X0pHTzJON3hkam16VURLRm80VXBKWGpkal9BNGFNQkx5WHNTVHFjLTA0U1dycnVybEJvYUx0d0NMVkVyanlTVGptMmM0SE1INA?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2027-01-01T10:16:47-05:00",
+      "summary": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026 Bloomberg",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
       "source": "The New York Times",
@@ -1022,6 +1172,21 @@
       }
     },
     {
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2027-01-01T09:07:09-05:00",
+      "summary": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Block: Significant Earnings Upside In 2027",
       "url": "https://seekingalpha.com/article/4981438-block-significant-earnings-upside-in-2027?source=feed_all_articles",
       "source": "Seeking Alpha",
@@ -1108,6 +1273,21 @@
         "label": "positive",
         "score": 0.4,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "How to claim your child’s Trump Account and request $1,000",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTXl2bXpwN3FUZU5VRGVpUkVtblJIZjZzN2JiWmJ5eHZpbWdJTUVZWXRVbE0wQi16dklWVkNaVkZKcFFKTEpuUFdWeG1nQzRXUVk2WTdoejlpOVpaN0lIZ3ZxZE9MSlBxcFpzUERqck00Q3RNMENVcDlVWUlSaGktdW9yRDJESWdiS0lzeNIBkgFBVV95cUxNMm04MV9rcjVCVldTMk1ldUhibWh0Z0ZfeG5YUjVPQ1Mwa2dqRVpNYnRpZ1JXbFRJcFQtcUMwZFVLcDNpTkxhSThWcFlJUHhqQlNlNEJxWDRlWmZhMTdiNGxoa3NvWC02NVpkZzJrLXVBd3hjZXFyQzg5R2pnTW1rNHpsbEhfTlByTzhsdV9IcFhkdw?oc=5",
+      "source": "Fox News",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2027-01-01T08:56:06-05:00",
+      "summary": "How to claim your child’s Trump Account and request $1,000 Fox News IRS Finalizes Rules for One-Time $1,000 Trump Account Contributions plansponsor Opinion | Trump Accounts are more ingenious than advertised The Washington Post ‘Definitely part of it’: Zach Young says Trump’s nam",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1577,6 +1757,21 @@
       }
     },
     {
+      "title": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWGl0bzRZeUpfUHBaaWVpdjB2dmNxczU4NlU1cW5vRWJkWVE0alpmR3liZXFwZnMtNTRLNTdPTUNaUFJrUDlmMnJoTnBqOW1CVzhDamdGWS1xZHdtRlhBNnQ5LXZ6a2ZvcmdnckRJT2NJZw?oc=5",
+      "source": "Axios",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2027-01-01T06:02:14-05:00",
+      "summary": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast Axios 5 moments that defined Washington’s relationship with AI in 2026 The Hill Big Tech Got Roasted in 2026. These Were the 7 Most Brutal Takedowns CNET Three Trends That Defined Tech in 2026 WSJ A year in AI: Hol",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Nutrition coach says one cheap breakfast staple is worth eating every single day",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTFxM1BDU21Ndm9HVmktVzR6aHJWRzZpR0tPcndibXVzQ1NieXVjMExzQmFWWFB3bnBIM2JXbjJtQ1hUWG5PRnhraXRUQ2dSLTUzX3N4UVlSdGFBeEZSdU15Y0JrQXlRYkdwdjkxMmNTdkY5NnlVcGhYMGRUUWlMLXdTN0xMRkZyRjl2aDFmLUxEQ3RUUWZwRW9xMnMzcTVtZThwWm95VGRtUDdTZE1taVJB0gG3AUFVX3lxTE00dm9GNzJoWi13OEdTWXRvUGVRNnBNRUU1OVJUbnpRZVN1bW9DR1FPTVF2YlBtb1ZpQ25MWHlqeWd6OEVWbjBFSkI1WFg2R3JQdTRnXzBVcHpKSkFzaWR3VXhBci1IbFBmYnExd0VTalRpVzBNdXRsTnRvMlo5dXVhTEpEbDhxTmFleFIzT2tIZ0Y5RVpmNjR5YUhTVWphOXdaNnh5LUp4aldqMTJaQkZfeEJLMzVrUQ?oc=5",
       "source": "Fox News",
@@ -1602,6 +1797,21 @@
       "sentiment": {
         "label": "positive",
         "score": 0.8,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5UG5aVlJLMmEtNGRNSXFKSVh2R29ZQkxtUGpnM2hhczFFdklNdmRKTVl4SzRHb0lPaDhYMUF2ZXRadGYxYk9aZ0xpbw?oc=5",
+      "source": "AFP.com",
+      "feed": "Google News: Inflation/Fed",
+      "category": "Economy",
+      "published": "2027-01-01T05:32:17-05:00",
+      "summary": "Stocks slump, dollar jumps as inflation boosts US rate hike bets AFP.com",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.8,
         "relevant": true,
         "v": 2
       }
@@ -1682,6 +1892,21 @@
       }
     },
     {
+      "title": "I tried Tesla's Cybercab. It was pretty impressive — with a few hiccups.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMTR6b1ZldXZoczdNWEc2QmVYcWdUZ1htd1Rua2JMemEyX3EtaVFxdUdNUEl0SVhOY1g2Y3ZRenJjYkNoOHlkU2ZtVGtFVGNzVmdZc0o5dmc4UVM3VlF0SUw3WGRRNGVhc1lHLXhZT1B1TEtsMS15MFUzMA?oc=5",
+      "source": "Business Insider",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2027-01-01T05:00:00-05:00",
+      "summary": "I tried Tesla's Cybercab. It was pretty impressive — with a few hiccups. Business Insider The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car InsideEVs Tesla delivered its first Cybercab. Can anyone actually buy one? USA Today Tesla Cybercab Sales A",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.1,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "ING Türkiye forecasts 26% inflation, interest rates above 30% by end of 2027",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT0paSTNzaEVsTDlBUERkeUF0VUtQX1JtZl85aHdxSEtIMG5YdmhVYmtFbjVNRzFCaDFYZ2ZLaXA2Rjh4Q0pXbGZwNzFzazdWaGVjb2FPM0ljeVZUUnZXdUhTaGlYc3RfeGdGd080eHNyUERyT1BZQkRqZ1BrUXNUWkcwUWs2Vm02QnRkZ3R5bWpmTG9SQXdHa2VOLVNhY0VEXzE5aERvOFdJbVFwTG4zLUdSbkc5OTVUcXhJ?oc=5",
       "source": "Türkiye Today",
@@ -1738,6 +1963,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2FmVkVnaXQ3YldjeE9MNDVVektCNG8wQVpYX3VFazVCeUZXdFJKODJJWHlDdnZZalU2Vl9IR3NaenZZSkVpaWNqRUFLNWJYNmRMMkJMemtYSUxaVktZRnhEZV9kWEoxYkJrcFQ2Ml9Cank0Q1laN1lxU200eUM1cGxLMHp5VWZ0X3pBRWxvcFB2WHB5S0hr?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2027-01-01T03:35:01-05:00",
+      "summary": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. Yahoo Finance My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock The Motley Fool My Annual Top 10 Stock Picks: 2027 Kiplinger The Best Growth Stocks to Buy in 2027 With $1,000 Yahoo Financ",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -1992,6 +2232,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG5QRTcwRTZJVEZwZkRkcmJHWWVzWHRVS1VLRUhtR1FjYTJ4S0g5cjU5SU4xRXJib3BzSXg2YWJpWGV6QkhkTXdXVUdpZG9pR2ZyUWxaX1R0MDNBSm1mNzVmSXpiWXA2dWprYjczbkh2cHp2SnJrS3hXdlBFaGl1TW1Kdm5feE5UNE5PajJsT1VCRzFzYVA3d1d4YjlYeFRKNVFsTTY2dlVzZXN5a2o1YnQwNnJUakdnRndEQ2N0d0hDUQ?oc=5",
+      "source": "The Guardian",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2027-01-01T00:00:00-05:00",
+      "summary": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Guardian 6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more Yahoo Finance Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist Reuters What 20",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
         "relevant": true,
         "v": 2
       }
@@ -2252,6 +2507,21 @@
       }
     },
     {
+      "title": "Musk Had Quite a 2026. His Shareholders, Not So Much.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zYXJHblVqcmRhX2l1bFdSS0JfS3J2OGJtSDYta292SVcxRW41bTQycnZDR1ZzZEtscmp5SkQzNmJDMGlOdmVhTEUyQW10b1p6VXcyeHoxVHQ2VklCaTJyZ0xreDV2Ul9ET1FhX1hjS2J6RE5tNDJRbHRR?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T16:58:00-05:00",
+      "summary": "Musk Had Quite a 2026. His Shareholders, Not So Much. Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
       "source": "Reuters",
@@ -2387,6 +2657,21 @@
       }
     },
     {
+      "title": "Small-Caps, Big Year: First Sweep Since 2016",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHem1HTGtUT0pudmJ2bEJzQWxPQ3lHY1RGLXhxS05vYkFoMmVfZ3VaS1ZFS0xjT0JzRi1SYzYyU1N1eVNiVFhld0xiNXhCdFV3STNWNHdXT3pUT1BwM2hBSlJkSzZuYUNJMmkxNFJnRlNCMExPdjFOSmhFT1Y2dVE?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T16:25:00-05:00",
+      "summary": "Small-Caps, Big Year: First Sweep Since 2016 Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "JetBlue, Alaska and Other Airlines Get Slammed Yet Again by Rising Oil Prices",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcUdBVk5Hei1kTUZEaG9VQ25lLVBIV0lCVm9qZ1ZVRU1FblNLRmg1WDFzTnpxcnVvNXBhNlJUTDV4cGFlbEVLZTlTUzhaM09sV3dGY2NIWVJyTzAzSl9zbURBaUVSQVVaRDJUVVNjY1owNWxfYjh3cVhSQ0tyUHBsZHdGd1FsMUJ5OHY4?oc=5",
       "source": "Barron's",
@@ -2428,6 +2713,51 @@
         "label": "negative",
         "score": -0.7,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUVtTGR2cV9aemVVRGlfTEJINnJnc1gyUzc2V2I4Ui11ZXJDN0NiLTV2d25zanJDUjFPVlNMOXRROUYzR05HeTR5RGpaZThqR2hkZlVtb1BrWkl0dnFvN3VZNkxQSDdUR3RrNlRGM0JzX3NzSW91TmNQNW5nb0xubUZoelc?oc=5",
+      "source": "The New York Times",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-31T16:08:20-05:00",
+      "summary": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did The New York Times My top 10 investing ‘duhs’ of 2026 Financial Times I Got 3 Big Bets Wrong In 2026: What I Learned Seeking Alpha 2026 Recap I started investing in US stocks in fall 2024 as a complete novice w",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Grok 5 beta launches with faster replies in Grok Bot",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRzgxYmZsN25TTGQ2WWlaWGxqUkdQZUpuc3lHc3BUMEdqNlNEdjBNYW9rNnVSM1dQQkEtck5QaFlLYV9Nb2FFakNsck05bFJwWkNPX0lYZ0VoNThBSWdR?oc=5",
+      "source": "9to5Mac",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-31T15:58:00-05:00",
+      "summary": "Grok 5 beta launches with faster replies in Grok Bot 9to5Mac Introducing Grok 5 | SpaceX Super Intelligence spacexsi.com Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It Yahoo Finance SpaceXSI opens Grok 5 beta, claiming t",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "Coinbase, Kalshi Stock Perps Face Trading Halt After Court Ruling",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGE0WjEtejY5WHoyelJfMWQtQWtGRmNtMkh3LV9vRDJRSHBsZmpXZDkwSl80NXZYSWtSZlhXaFotcUFBNUlZMEdGeVY4elRJdm1ZX2xpMlFSeUF0TU1CWUExVTY3VzMtWWZMay1fX2MtUVBGWUwzbmRTdzBtZWxmczFaLVFZVVZVSDlXTnlFeGpjcTFCWC1OeTZ3?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T15:45:00-05:00",
+      "summary": "Coinbase, Kalshi Stock Perps Face Trading Halt After Court Ruling Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
+        "relevant": false,
         "v": 2
       }
     },
@@ -2807,6 +3137,21 @@
       }
     },
     {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUlrWlB6OGdoVTVZa3NFUlJQdmNRZFBoNEpucm9ObWpjTEU0WnlnYmFxakZjdjlaczNHYWlDZ0lHX01BNm1kRER5S05UZWpoTnFiY3FzcFdYQlVIMDNNd3RONnJCeTBJd1pRQWJpVzNLQVd6eHBwSC00V3pKSmFGUGgxM2pZY2wzTHRjY3JIaDhjRmdYcjY5SmpCVHV5QQ?oc=5",
+      "source": "TechCrunch",
+      "feed": "Google News: Business",
+      "category": "Markets",
+      "published": "2026-12-31T13:13:23-05:00",
+      "summary": "Elizabeth Holmes heads into 2027 still fighting her conviction TechCrunch Lawyers for Elizabeth Holmes push judge to throw out fraud conviction ABC News - Breaking News, Latest News and Videos Elizabeth Holmes’s new court fight rests on ‘repackaged’ failed arguments, prosecutor s",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "Lula Replaces Environmental Icon as Economic Goals Shape Agenda",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWhhNEV6d0NvblpOQUxleTdkWTdabDAyQ3FIOG9xRDRHMWhXZ1VacUlEUDBaeTVXV3ZfWlBHYlFRRUM3OGd1VmJ6TzJJanZmYkhrNTZRUzJ0em9zTVVoRUJROF9FT01oSWV1N2NiMy12VGtocXRmQ05Sd190TDVuVkdmdVJKUnpHZktUclpSbFBIUnNJSU9jbVpKd256MndGaUN3WjRZY0tOMGIzOFhjeFZ3dkE?oc=5",
       "source": "Bloomberg",
@@ -2877,6 +3222,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "US to Kick Off New Year With a Shrinking Population, Census Says",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGRkamNGMmtCODVQQmZpRHYyb01nUWRNRkxPUzk2bHcwUmJKazFBUnpoN01pVHRIN3pBazZWa0NaUTRPbzdDQnhZX1IyV1R4ZmdjamJFU3RwcmZzb3AySk15ZXllVjNRd0tvVXVYdVlGcGV6cHNRblVvWERUTjFBTGhiUkFTd1ROTlVvYWRRSHJzRzN0TXNQRDYyQmVBV0xwbGhFdWNlRmNwbTFMN1ppZHFyU2k?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-31T12:48:48-05:00",
+      "summary": "US to Kick Off New Year With a Shrinking Population, Census Says Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
         "relevant": true,
         "v": 2
       }
@@ -3032,6 +3392,21 @@
       }
     },
     {
+      "title": "MSTR Stock Gets a Boost as Cryptos’ Existential Threat Could Be Easing",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVA1Y1ZUNnZEeUNFckk3WEJfaW9kXzkwS1o4SG1LZlJ0NHRCVHg3T0x4RVNEbllZWG1fdVN4NE1fQjBoNmhkYk5UdnJoWUl5QTlMY092U1R4U0pOWkV4eFhIM05RcVp2S3VhQzZUeDV5clRoeTN3dTdyZXdTSWZUYXhB?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T11:44:00-05:00",
+      "summary": "MSTR Stock Gets a Boost as Cryptos’ Existential Threat Could Be Easing Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
+        "relevant": false,
+        "v": 2
+      }
+    },
+    {
       "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
       "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
       "source": "CNBC Top News",
@@ -3058,6 +3433,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "‘King Dollar’ Closes Out Best Year Since 2015. But the Gains Come With a Cost.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3JEWEllYTVSTGR1TG1uMWdVdUxoNnE5MVM5aTBJZWFRc0gzNkdZV0FXcHVnZ0pJNjF5Y3Y3X1RnM2VIN2VpNGpPd1h4M3VRVmFyc095cG9ucUZhM1BreEMxaUZBVjN3Nkx5eURaMHVrckQ0QmloS0xHWFlkV1plZlk0TXp4NnVIR1I5cQ?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T11:01:00-05:00",
+      "summary": "‘King Dollar’ Closes Out Best Year Since 2015. But the Gains Come With a Cost. Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": -0.1,
+        "relevant": true,
         "v": 2
       }
     },
@@ -3118,6 +3508,21 @@
         "label": "negative",
         "score": -0.4,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Dogs of the Dow: 10 Dividend Stocks to Watch in 2027",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV3VjZ0tQZU43REhpT0JCZnU2cUdLd1JVWnR5OFRzRUtTZHNIbXpkLWJLMEVZV0FiVnFiWjNWUWJITXdzRGJEak1ESk5sdm0zdE9ack44bEhoZURfc3FIbjItNk9vcnZFczN6MlpfSVFMZXJjQW9BNkprUWdYWWNiN3Fid2Q?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T10:10:00-05:00",
+      "summary": "Dogs of the Dow: 10 Dividend Stocks to Watch in 2027 Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -3223,6 +3628,21 @@
         "label": "positive",
         "score": 0.7,
         "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "3 Reasons Tesla Stock Doesn’t Need a SpaceX Deal to Have a Big 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KN19mX3FPQnMzZmxDTmZjMVptWk5HXzcyemxITFdzVURXLXF2V0ZJS2NwdmJXY1lPLTBTVzBQcmxvSjlCVVdiVERnaXhxa2d0ZlRoNTNSd0w2TUs2bDFibGVtV19oeEYtODZBbUdZVjJFOTd0dHNCZFlB?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T08:51:00-05:00",
+      "summary": "3 Reasons Tesla Stock Doesn’t Need a SpaceX Deal to Have a Big 2027 Barron's",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": false,
         "v": 2
       }
     },
@@ -3347,6 +3767,21 @@
       }
     },
     {
+      "title": "S&P 500 Futures Decline in Premarket Trading; Insight Enterprises, Moog Lag",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdE1raTBiYV9Wa1lPbmtIVzBzWno0Z0pWSm5DaTc5clVVb25pd3pFdFFodDlzd3hzaERpT2ZtemtGZHV1aEIyRm5VN210aUU1R3J3TnE1ZF9VbzRzbFBvSVFWVGduZkhDaHBFb1NHbmFrVjRMeGhjR0swNHBsNHlqcmxzRGIyd2lrX09VOG5XOU82dXYyQ0FVdm5YeEhreHVnNVhWZmp6bjJTZU9wUEJSdlVfN2RoZw?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T07:30:00-05:00",
+      "summary": "S&P 500 Futures Decline in Premarket Trading; Insight Enterprises, Moog Lag Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
       "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
       "source": "CNBC Top News",
@@ -3447,6 +3882,21 @@
       "sentiment": {
         "label": "positive",
         "score": 0.3,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "How One of the Stock Market’s Greatest Strengths Could Become Its Biggest Risk",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzlrTUQzSFdQc0Y1UlJxUjZZM210YzFXNmViYUw2QVR3Wnpfak1mVlNHUmxVWWhPNlp2QUhkYy1WOGpwV1hYU3VYazVoZWEwMkZXT256Mkc4NWZVRnlzWmlkZllEQmI2cVhORHZBNDgtejA0enY2YzR5QlN6aEl4c2MxMVpHSUNxNG1MLVd4YzdGcGkxbEV1bm5fd0lMd3hWUnlGcWNTR0twc2V0UnBLSUl2bm5jY2ZCUE5Z?oc=5",
+      "source": "Barron's",
+      "feed": "Barron's",
+      "category": "Markets",
+      "published": "2026-12-31T06:30:00-05:00",
+      "summary": "How One of the Stock Market’s Greatest Strengths Could Become Its Biggest Risk Barron's",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.6,
         "relevant": true,
         "v": 2
       }
@@ -3609,6 +4059,21 @@
       "category": "Markets",
       "published": "2026-12-31T05:15:00-05:00",
       "summary": "Bonds Are in a Sweet Spot: Barron’s Top Income Plays for 2027 Barron's",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "Singapore PM says economy grew faster than expected despite challenges",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0t2UWhrWkdCRmNUSEZPdkdnMk9HRFo1RHFZU3B3YXpCdW9fTUdSQmEyOHpqX0dNbWUxMk9EcHBCYUwyM05nVWxkM1VNUHBESHZLdEVhTDdaZXhyN0JjWFhZcEh0VnRMY1U4QkJ6dkd0ZjRyY2syM1hieGJQUGZjRm9tdmpEN3YwRkNXZFFrZF9GLU00eWhmeXFoM0NPczNrbjZGaVFqU2haTkJkNU9YMGhqTW1PT2NqekdIUkpxbUhQajg?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-31T05:04:01-05:00",
+      "summary": "Singapore PM says economy grew faster than expected despite challenges Reuters",
       "sentiment": {
         "label": "positive",
         "score": 0.6,
@@ -3797,6 +4262,21 @@
       }
     },
     {
+      "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-31T01:29:28-05:00",
+      "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say Reuters",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEdYakdkcVd1Z3hDRC1yNWxQajdKTmdTR2ZDQ25kZGQycl9rN3BqWnFreG5GRTZhcE1iaER0ak9wOEtaWDR5cmpoVmVVQjVKS2NwdC1lQmtZWGFJSUFXYTgzSVJwS1V0TXRWRDFpM2pzNVB0MVdiZGtHdmdqSXFRdlhpeWxzVWZjRVJJY1RYXzRBZXM3TE9IQmhvNk5zRWI4M3NIclBObUUtV2VJdXBF?oc=5",
       "source": "Bloomberg",
@@ -3917,6 +4397,21 @@
       }
     },
     {
+      "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDBESm80ZFRNWFc0N0hhLXI0ck5IeHV0OXBnQzYtSnVDNGQ2UDgyYXRGYm1TRko4M2Y4N3EzNHZmNkkxeVIzblRNUWhmVm10eXpGYXh0OTJGMzlVaHVwV2RlaGJHaUh2SnZJZHlvVHVCcTh4TTZDU05sMGJBTEZraHZDcXZyaWJUZlZoS05NVVRkYl80S3pYUThRRnl1U3ZPZmk2dWViMWczOXhEREpUTDNIVkU0dw?oc=5",
+      "source": "Bloomberg",
+      "feed": "Bloomberg",
+      "category": "Markets",
+      "published": "2026-12-30T22:10:00-05:00",
+      "summary": "Copper Spikes After US Announces Tariffs on Imports of the Metal Bloomberg",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Trump hits refined copper imports with 15% tariff",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
       "source": "Reuters",
@@ -3957,6 +4452,21 @@
       "sentiment": {
         "label": "negative",
         "score": -0.7,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
+      "title": "China state investment firms pledge to help stabilise stock market",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5",
+      "source": "Reuters",
+      "feed": "Reuters",
+      "category": "Markets",
+      "published": "2026-12-30T21:16:50-05:00",
+      "summary": "China state investment firms pledge to help stabilise stock market Reuters",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5,
         "relevant": true,
         "v": 2
       }
@@ -8132,6 +8642,21 @@
       }
     },
     {
+      "title": "Illinois",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oQTNEcE5obU9sbkRodHFGbjlyTHppcS1Od0l3V0hZTl9wTkRFU2hmLWwtVXUwUGdRYzhQNXdZUHBOdng0SDFkTjJrY1NMMXd0YWJGSThENFhheWNf?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-16T05:00:43-05:00",
+      "summary": "Illinois Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Cheyenne, WY Economy at a Glance",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnNU1kLWhyQ0hrWm5aZUV5V1RqdzRPZjZadXNPYkNfTTVpQ1oyUnJWdjNOWXd4LUJIQzg2NUU0dXJtcUZYX2g3SlhBbW1IaWx0NzViU0xOWVY5Sm8?oc=5",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -8222,6 +8747,21 @@
       }
     },
     {
+      "title": "Goldsboro, NC Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rQWZlSmF2bkcwMWlnc3lBRFFjN3d5SUhvaHpGRzVmUVAzT0tlSkZ0UkxLWFduaDN5OVIxOFE2TlMzcHY0V01IM29JS2pqbFc1VkFtZUhCZm1TSW5C?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-15T23:30:59-05:00",
+      "summary": "Goldsboro, NC Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
+        "v": 2
+      }
+    },
+    {
       "title": "Our Leadership",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5RTNaUVp2LXBQOEdnWVZieE56emZwOGwyVUtTT3ZUT1dfaGJmUUd6bzFQQk5Sb1UtSlNoSlQtbV9NQk1sZ18xbXpIV0JoUQ?oc=5",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -8278,6 +8818,21 @@
         "label": "neutral",
         "score": 0.0,
         "relevant": false,
+        "v": 2
+      }
+    },
+    {
+      "title": "San Francisco-Oakland-Fremont, CA Economy at a Glance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pdDZzTUdiYkpjSFhDVjhDVWoxUnkyUkJZLUVDOXd3NC1KanY4Tkk2QzlnNDRKREFmelczTHNmVFdMZFctWXI4SHhBd1hUVk5vbGw4RTc2eXFJUFBycm93Wg?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "feed": "BLS",
+      "category": "Policy",
+      "published": "2016-12-14T02:21:56-05:00",
+      "summary": "San Francisco-Oakland-Fremont, CA Economy at a Glance Bureau of Labor Statistics (.gov)",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "relevant": true,
         "v": 2
       }
     },
